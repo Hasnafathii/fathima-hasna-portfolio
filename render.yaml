@@ -1,0 +1,16 @@
+# Render Blueprint — lets Render create the website automatically.
+# Docs: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: fathima-hasna-portfolio
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node server.js
+    envVars:
+      - key: CONTACT_TO
+        value: hasnafathii2398@gmail.com
+      - key: CONTACT_FROM
+        value: "Portfolio <onboarding@resend.dev>"
+      - key: RESEND_API_KEY
+        sync: false

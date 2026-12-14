@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Illustration of a fingerprint under investigation">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 H0 V40" fill="none" stroke="#22334F" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#9C5C3C" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#9C5C3C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="#15233B"/>
+  <rect width="1200" height="800" fill="url(#grid)" opacity="0.55"/>
+  <circle cx="600" cy="380" r="430" fill="url(#glow)"/>
+
+  <!-- Fingerprint arches -->
+  <g fill="none" stroke="#E4B896" stroke-linecap="round">
+    <path d="M 392 486 C 392 330 470 258 560 258 C 650 258 728 330 728 486" stroke-width="4" opacity="0.9"/>
+    <path d="M 432 486 C 432 352 490 296 560 296 C 630 296 688 352 688 486" stroke-width="3.5" opacity="0.8"/>
+    <path d="M 472 486 C 472 375 512 334 560 334 C 608 334 648 375 648 486" stroke-width="3" opacity="0.72"/>
+    <path d="M 512 486 C 512 398 532 372 560 372 C 588 372 608 398 608 486" stroke-width="2.5" opacity="0.62"/>
+    <path d="M 548 486 C 548 424 553 408 560 408 C 567 408 572 424 572 486" stroke-width="2" opacity="0.5"/>
+    <path d="M 356 486 C 356 314 448 220 560 220 C 672 220 764 314 764 486" stroke-width="2" opacity="0.35" stroke-dasharray="3 10"/>
+  </g>
+
+  <!-- Magnifying glass -->
+  <g>
+    <circle cx="856" cy="356" r="132" fill="#FBF7F1" opacity="0.06"/>
+    <circle cx="856" cy="356" r="132" fill="none" stroke="#F5EFE5" stroke-width="7"/>
+    <circle cx="856" cy="356" r="104" fill="none" stroke="#E4B896" stroke-width="2" opacity="0.6"/>
+    <path d="M 950 452 L 1044 552" stroke="#F5EFE5" stroke-width="22" stroke-linecap="round"/>
+    <path d="M 950 452 L 1044 552" stroke="#9C5C3C" stroke-width="10" stroke-linecap="round"/>
+    <path d="M 810 322 C 826 296 850 282 878 282" fill="none" stroke="#F5EFE5" stroke-width="4" stroke-linecap="round" opacity="0.65"/>
+  </g>
+
+  <!-- Evidence markers -->
+  <g>
+    <circle cx="300" cy="634" r="7" fill="#9C5C3C"/>
+    <circle cx="300" cy="634" r="17" fill="none" stroke="#9C5C3C" stroke-width="1.5" opacity="0.5"/>
+    <path d="M 332 634 H 386" stroke="#43516A" stroke-width="2" stroke-dasharray="5 7"/>
+  </g>
+  <g>
+    <circle cx="1010" cy="650" r="7" fill="#9C5C3C"/>
+    <circle cx="1010" cy="650" r="17" fill="none" stroke="#9C5C3C" stroke-width="1.5" opacity="0.5"/>
+    <path d="M 978 650 H 924" stroke="#43516A" stroke-width="2" stroke-dasharray="5 7"/>
+  </g>
+
+  <rect x="96" y="96" width="96" height="2" fill="#9C5C3C"/>
+  <rect x="96" y="96" width="2" height="96" fill="#9C5C3C"/>
+  <rect x="1008" y="702" width="96" height="2" fill="#9C5C3C"/>
+  <rect x="1102" y="608" width="2" height="96" fill="#9C5C3C"/>
+
+  <circle cx="1100" cy="210" r="4" fill="#E4B896"/>
+  <circle cx="1130" cy="210" r="2" fill="#E4B896"/>
+  <circle cx="160" cy="560" r="3" fill="#43516A"/>
+</svg>

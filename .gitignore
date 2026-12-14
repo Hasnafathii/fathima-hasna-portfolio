@@ -1,0 +1,11 @@
+# Private settings
+.env
+
+# Saved contact messages
+data/messages.json
+
+# Dependencies and system files
+node_modules/
+npm-debug.log*
+.DS_Store
+Thumbs.db

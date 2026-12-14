@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Illustration of layered editorial design work">
+  <rect width="1200" height="800" fill="#FBF7F1"/>
+
+  <circle cx="990" cy="260" r="300" fill="#EFE6D8"/>
+  <circle cx="990" cy="260" r="220" fill="none" stroke="#DCCEB9" stroke-width="1.5"/>
+  <circle cx="990" cy="260" r="140" fill="none" stroke="#DCCEB9" stroke-width="1" stroke-dasharray="2 9"/>
+
+  <!-- Back card -->
+  <g transform="rotate(4 700 430)">
+    <rect x="540" y="160" width="360" height="500" rx="20" fill="#15233B"/>
+    <rect x="576" y="204" width="150" height="16" rx="8" fill="#E4B896"/>
+    <rect x="576" y="238" width="250" height="10" rx="5" fill="#43516A"/>
+    <rect x="576" y="260" width="200" height="10" rx="5" fill="#43516A"/>
+    <circle cx="720" cy="400" r="92" fill="#9C5C3C"/>
+    <circle cx="720" cy="400" r="64" fill="none" stroke="#F5EFE5" stroke-width="1.5" opacity="0.45"/>
+    <rect x="576" y="540" width="288" height="10" rx="5" fill="#43516A"/>
+    <rect x="576" y="566" width="220" height="10" rx="5" fill="#43516A"/>
+    <rect x="576" y="592" width="252" height="10" rx="5" fill="#43516A"/>
+  </g>
+
+  <!-- Front card -->
+  <g transform="rotate(-4 350 400)">
+    <rect x="150" y="140" width="420" height="530" rx="22" fill="#EFE6D8" stroke="#DCCEB9" stroke-width="2"/>
+    <rect x="150" y="140" width="420" height="170" rx="22" fill="#9C5C3C"/>
+    <path d="M150 310 H570" stroke="#8A4F33" stroke-width="2"/>
+
+    <text x="190" y="405" font-family="Georgia, 'Times New Roman', serif" font-size="150" fill="#15233B">Aa</text>
+    <rect x="190" y="440" width="240" height="9" rx="4.5" fill="#C9B79E"/>
+    <rect x="190" y="462" width="300" height="9" rx="4.5" fill="#DCCEB9"/>
+    <rect x="190" y="484" width="270" height="9" rx="4.5" fill="#DCCEB9"/>
+    <rect x="190" y="506" width="190" height="9" rx="4.5" fill="#DCCEB9"/>
+
+    <circle cx="206" cy="584" r="16" fill="#15233B"/>
+    <circle cx="250" cy="584" r="16" fill="#9C5C3C"/>
+    <circle cx="294" cy="584" r="16" fill="#E4B896"/>
+    <circle cx="338" cy="584" r="16" fill="#FBF7F1" stroke="#DCCEB9" stroke-width="1.5"/>
+  </g>
+
+  <!-- Colour swatches -->
+  <g>
+    <rect x="846" y="584" width="252" height="116" rx="18" fill="#FFFFFF" stroke="#E5D8C5" stroke-width="1.5"/>
+    <circle cx="890" cy="642" r="21" fill="#15233B"/>
+    <circle cx="944" cy="642" r="21" fill="#9C5C3C"/>
+    <circle cx="998" cy="642" r="21" fill="#E4B896"/>
+    <circle cx="1052" cy="642" r="21" fill="#EFE6D8"/>
+    <circle cx="890" cy="642" r="21" fill="none" stroke="#FBF7F1" stroke-width="1" opacity="0.35"/>
+  </g>
+
+  <!-- Pen-tool curve -->
+  <path d="M120 748 C 300 640, 520 780, 700 690 S 1000 600, 1120 680" fill="none" stroke="#C9B79E" stroke-width="1.5" stroke-dasharray="4 8"/>
+  <circle cx="120" cy="748" r="5" fill="#9C5C3C"/>
+  <circle cx="700" cy="690" r="5" fill="#15233B"/>
+  <circle cx="1120" cy="680" r="5" fill="#9C5C3C"/>
+</svg>

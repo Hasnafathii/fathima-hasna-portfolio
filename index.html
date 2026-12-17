@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfolio of Fathima Hasna — IT undergraduate and administrative professional based in Hemmathagama, Sri Lanka. Passionate about technology, web development and continuous learning." />
+  <meta name="description" content="Portfolio of Fathima Hasna - Bachelor of Applied Information Technology undergraduate at SLTC Research University, freelancer and aspiring IT professional seeking an IT internship, with interests in software engineering, web development, UI/UX design, network engineering and data analysis." />
   <meta name="author" content="Fathima Hasna" />
   <meta name="theme-color" content="#15233B" />
-  <title>Fathima Hasna | IT Undergraduate &amp; Administrative Professional</title>
+  <title>Fathima Hasna | Administrative Professional &amp; IT Undergraduate</title>
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
@@ -17,34 +17,36 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Manrope:wght@300..700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="style.css" />
+  <!-- Tailwind CSS build (source: src/tailwind.css) -->
+  <link rel="stylesheet" href="assets/css/site.css" />
 </head>
 <body>
 
+  <div class="scroll-progress" aria-hidden="true"></div>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- =========================================================
        HEADER / STICKY NAVIGATION
        ========================================================= -->
-  <header class="site-header" id="siteHeader">
-    <div class="container nav">
+  <header class="site-header fixed inset-x-0 top-0 z-[100] flex h-20 items-center border-b border-transparent transition-[background,box-shadow,border-color] duration-300" id="siteHeader">
+    <div class="wrap relative flex items-center justify-between gap-6">
 
-      <a href="#home" class="brand" aria-label="Fathima Hasna — home">
-        <span class="brand-mark" aria-hidden="true">FH</span>
-        <span class="brand-name">Fathima Hasna</span>
+      <a href="#home" class="group inline-flex shrink-0 items-center gap-3" aria-label="Fathima Hasna — home">
+        <span class="grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-navy to-navy-soft font-serif text-[0.95rem] font-semibold tracking-wide text-on-navy shadow-[0_8px_18px_-8px_rgb(21_35_59/0.8)] transition-transform duration-300 group-hover:-rotate-6 max-[520px]:h-9 max-[520px]:w-9" aria-hidden="true">FH</span>
+        <span class="font-serif text-[1.06rem] font-semibold tracking-tight max-[520px]:text-[0.98rem]">Fathima Hasna</span>
       </a>
 
-      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <nav class="site-nav flex items-center gap-0.5" id="navLinks" aria-label="Main navigation">
         <a href="#home" class="nav-link">Home</a>
         <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
         <a href="#skills" class="nav-link">Skills</a>
         <a href="#projects" class="nav-link">Projects</a>
-        <a href="#experience" class="nav-link">Experience</a>
         <a href="#education" class="nav-link">Education</a>
         <a href="#contact" class="nav-link">Contact</a>
       </nav>
 
-      <button class="menu-btn" id="menuBtn" type="button"
+      <button class="menu-btn hidden h-[42px] w-[42px] flex-col justify-center gap-[5px] rounded-[10px] border border-line bg-white/60 px-2.5" id="menuBtn" type="button"
               aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
         <span></span><span></span><span></span>
       </button>
@@ -56,103 +58,151 @@
     <!-- =========================================================
          1. HOME / HERO
          ========================================================= -->
-    <section class="hero" id="home">
-      <div class="hero-glow" aria-hidden="true"></div>
+    <section class="relative overflow-hidden bg-cream pb-24 pt-[150px] max-[760px]:pt-[128px]" id="home">
+      <!-- Soft animated aurora background -->
+      <div class="hero-glow pointer-events-none absolute -right-[140px] -top-[180px] h-[620px] w-[620px] animate-blob rounded-full bg-[radial-gradient(circle,rgb(239_230_216/0.95),rgb(239_230_216/0)_68%)]" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute -left-[160px] top-[120px] h-[440px] w-[440px] animate-blob rounded-full bg-[radial-gradient(circle,rgb(242_227_216/0.85),rgb(242_227_216/0)_70%)] blur-2xl [animation-delay:-7s]" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute bottom-[-140px] left-[30%] h-[360px] w-[360px] animate-soft-pulse rounded-full bg-[radial-gradient(circle,rgb(228_184_150/0.22),transparent_70%)]" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute -bottom-[220px] -right-[160px] h-[520px] w-[520px] rounded-full border border-navy/[0.06]" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute -right-32 top-24 h-[440px] w-[440px] animate-spin-slow rounded-full bg-[conic-gradient(from_0deg,transparent_0deg,rgb(228_184_150/0.35)_70deg,transparent_150deg,rgb(156_92_60/0.18)_240deg,transparent_330deg)] blur-3xl" aria-hidden="true"></div>
 
-      <div class="container hero-grid">
+      <!-- Floating light particles -->
+      <div class="pointer-events-none absolute inset-0" aria-hidden="true">
+        <span class="absolute left-[8%] top-[26%] h-2 w-2 animate-float rounded-full bg-accent/30 [animation-delay:-1s]"></span>
+        <span class="absolute left-[44%] top-[17%] h-1.5 w-1.5 animate-float-slow rounded-full bg-accent/40 [animation-delay:-3s]"></span>
+        <span class="absolute right-[9%] top-[34%] h-2.5 w-2.5 animate-float-fast rounded-full bg-accent-light/60 [animation-delay:-2s]"></span>
+        <span class="absolute left-[52%] bottom-[16%] h-1.5 w-1.5 animate-float rounded-full bg-navy/15 [animation-delay:-4s]"></span>
+        <span class="absolute right-[42%] top-[12%] h-1 w-1 animate-soft-pulse rounded-full bg-accent/50"></span>
+      </div>
 
-        <div class="hero-copy">
-          <p class="kicker">
-            <span class="kicker-line" aria-hidden="true"></span>
+      <div class="wrap relative z-[1] grid grid-cols-[minmax(0,1.04fr)_minmax(0,0.96fr)] items-center gap-16 max-[1024px]:grid-cols-1 max-[1024px]:gap-14">
+
+        <div class="max-[1024px]:text-center">
+          <p class="flex animate-enter items-center gap-3 text-[0.76rem] font-semibold uppercase tracking-[0.24em] text-accent [animation-delay:80ms] max-[1024px]:justify-center">
+            <span class="h-px w-[34px] bg-current opacity-55" aria-hidden="true"></span>
             Hello, I'm
           </p>
 
-          <h1 class="hero-title">
-            Fathima Hasna<span class="accent-dot">.</span>
+          <h1 class="mb-4 mt-[18px] animate-enter text-[clamp(3rem,6.2vw,5.1rem)] font-semibold leading-[0.98] tracking-[-0.035em] [animation-delay:160ms] max-[760px]:text-[clamp(2.6rem,11vw,3.6rem)]">
+            Fathima Hasna<span class="inline-block animate-soft-pulse text-accent">.</span>
           </h1>
 
-          <p class="hero-role">
-            <span>IT Undergraduate</span>
-            <span class="role-sep" aria-hidden="true"></span>
-            <span>Administrative Professional</span>
-          </p>
+          <div class="flex animate-enter flex-wrap items-center gap-3 [animation-delay:240ms] max-[1024px]:justify-center">
+            <span class="inline-flex w-[292px] items-center justify-center gap-2 rounded-full border border-accent/25 bg-accent-soft/70 px-3.5 py-1.5 text-[0.68rem] font-bold uppercase tracking-[0.18em] text-accent-dark shadow-[0_8px_20px_-14px_rgb(156_92_60/0.7)] max-[520px]:w-[256px] max-[520px]:tracking-[0.13em]">
+              <span class="h-1.5 w-1.5 shrink-0 animate-pulse-dot rounded-full bg-accent" aria-hidden="true"></span>
+              <span class="sr-only">IT Undergraduate</span>
+              <span class="role-rotator" id="roleRotator" aria-hidden="true">IT Undergraduate</span>
+            </span>
+          </div>
 
-          <p class="hero-intro">
-            Welcome to my personal portfolio. I am passionate about technology,
-            continuous learning and creating meaningful digital experiences.
-          </p>
-
-          <div class="hero-actions">
-            <a href="#projects" class="btn btn--primary">
-              Explore My Work
+          <div class="mb-8 mt-[22px] flex animate-enter flex-wrap gap-3 [animation-delay:400ms] max-[1024px]:justify-center max-[520px]:flex-col">
+            <a href="#experience" class="btn btn-primary max-[520px]:w-full">
+              View My Experience
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
 
             <!-- Download CV: replace assets/cv/fathima-hasna-cv.pdf with your own PDF (keep the name) -->
-            <a href="assets/cv/fathima-hasna-cv.pdf" class="btn btn--ghost" download>
+            <a href="assets/cv/fathima-hasna-cv.pdf" class="btn btn-ghost max-[520px]:w-full" download>
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 11l5 5 5-5M4 21h16"/></svg>
               Download CV
             </a>
           </div>
 
-          <div class="hero-meta">
-            <span class="meta-item">
-              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 6-9 12-9 12S3 16 3 10a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div class="flex animate-enter flex-wrap items-center gap-[22px] [animation-delay:480ms] max-[1024px]:justify-center max-[520px]:flex-col max-[520px]:gap-3">
+            <span class="inline-flex items-center gap-2 text-[0.82rem] text-muted">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent" aria-hidden="true"><path d="M21 10c0 6-9 12-9 12S3 16 3 10a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
               Hemmathagama, Sri Lanka
             </span>
-            <span class="meta-item">
-              <span class="status-dot" aria-hidden="true"></span>
-              Open to opportunities
+            <span class="inline-flex flex-wrap items-center gap-x-2 gap-y-1 text-[0.82rem] font-semibold text-navy">
+              <span class="inline-block h-[7px] w-[7px] animate-pulse-dot rounded-full bg-[#2F7D5A]" aria-hidden="true"></span>
+              <span>Open to IT Internship Opportunities <span class="text-accent" aria-hidden="true">|</span> Eager to Learn, Grow &amp; Contribute</span>
             </span>
           </div>
         </div>
 
         <!-- Profile photo: replace assets/images/profile.jpg with another photo (keep the name) -->
-        <div class="hero-visual" data-reveal>
-          <div class="portrait-wrap">
-            <div class="portrait-frame">
+        <div class="relative w-full max-w-[420px] animate-enter-right justify-self-center pb-[26px] [animation-delay:260ms] max-[1024px]:mt-2.5 max-[1024px]:max-w-[400px] max-[760px]:flex max-[760px]:max-w-[380px] max-[760px]:flex-col max-[760px]:pb-0">
+
+          <!-- Slow-orbiting dotted ring + soft rotating glow behind the portrait -->
+          <div class="pointer-events-none absolute left-1/2 top-1/2 z-0 hidden h-[540px] w-[540px] -translate-x-1/2 -translate-y-1/2 animate-spin-slow rounded-full bg-[conic-gradient(from_0deg,transparent_0deg,rgb(228_184_150/0.45)_60deg,transparent_140deg,rgb(156_92_60/0.28)_220deg,transparent_320deg)] blur-2xl min-[761px]:block" aria-hidden="true"></div>
+          <div class="pointer-events-none absolute left-1/2 top-1/2 z-0 hidden h-[530px] w-[530px] -translate-x-1/2 -translate-y-1/2 animate-spin-slow rounded-full border border-dashed border-accent/25 min-[761px]:block" aria-hidden="true">
+            <span class="absolute -top-[7px] left-1/2 h-3.5 w-3.5 -translate-x-1/2 rounded-full bg-accent shadow-[0_0_18px_5px_rgb(156_92_60/0.45)]"></span>
+            <span class="absolute -bottom-[5px] left-1/2 h-2.5 w-2.5 -translate-x-1/2 rounded-full bg-accent-light shadow-[0_0_14px_4px_rgb(228_184_150/0.5)]"></span>
+          </div>
+
+          <div class="relative animate-float-slow before:absolute before:inset-0 before:z-0 before:translate-x-[18px] before:translate-y-[18px] before:rounded-[230px_230px_26px_26px] before:border before:border-accent/40 before:content-[''] max-[520px]:before:translate-x-3 max-[520px]:before:translate-y-3">
+            <div class="group relative z-[1] aspect-[4/5] overflow-hidden rounded-[230px_230px_26px_26px] border border-line bg-beige shadow-float transition-shadow duration-500 ease-soft hover:shadow-[0_0_70px_-10px_rgb(156_92_60/0.5)]">
               <img src="assets/images/profile.jpg"
                    alt="Portrait of Fathima Hasna"
-                   width="990" height="1280" />
+                   width="990" height="1280"
+                   class="h-full w-full object-cover object-[center_22%] transition-transform duration-1000 ease-soft group-hover:scale-[1.04]" />
             </div>
           </div>
 
-          <div class="floating-note">
-            <span class="note-icon" aria-hidden="true">
+          <div class="absolute -left-[26px] top-12 z-[3] flex animate-float-fast items-center gap-2.5 rounded-[14px] border border-line bg-white/95 px-3.5 py-2.5 shadow-card backdrop-blur-sm max-[760px]:static max-[760px]:mt-[18px] max-[760px]:self-start">
+            <span class="grid h-[33px] w-[33px] shrink-0 place-items-center rounded-[9px] bg-accent-soft text-accent" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m22 10-10-5L2 10l10 5 10-5Z"/><path d="M6 12.5V17c3 2.5 9 2.5 12 0v-4.5"/></svg>
             </span>
             <div>
-              <small>Currently studying</small>
-              <strong>BSc Applied IT</strong>
+              <small class="block text-[0.6rem] uppercase tracking-[0.08em] text-muted-light">Currently studying</small>
+              <strong class="block font-serif text-[0.92rem] font-semibold text-navy">BSc Applied IT</strong>
             </div>
           </div>
 
-          <!-- Professional skills floating around the profile photo -->
-          <div class="skill-cloud">
-            <p class="skill-cloud-title">Professional Skills</p>
-            <ul class="skill-cloud-list">
-              <li>Problem Solving</li>
-              <li>Teamwork and Collaboration</li>
-              <li>Communication Skills</li>
-              <li>Time Management</li>
-              <li>Critical Thinking</li>
-              <li>Multitasking</li>
-              <li>Organization</li>
-              <li>Adaptability</li>
-            </ul>
-          </div>
         </div>
 
       </div>
     </section>
 
     <!-- =========================================================
+         SKILLS MARQUEE (decorative strip)
+         ========================================================= -->
+    <div class="marquee" aria-label="Skills and tools">
+      <div class="marquee-track">
+        <ul class="marquee-group">
+          <li>Python</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>Java</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>JavaScript</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>Node.js</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>HTML &amp; CSS</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>Git &amp; GitHub</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>Figma</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>Database Management</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>Web Development</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>UI/UX Design</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>Software Engineering</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>Network Engineering</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>Data Analysis</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>Problem Solving</li><li class="marquee-dot" aria-hidden="true">✦</li>
+        </ul>
+        <ul class="marquee-group" aria-hidden="true">
+          <li>Python</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>Java</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>JavaScript</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>Node.js</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>HTML &amp; CSS</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>Git &amp; GitHub</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>Figma</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>Database Management</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>Web Development</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>UI/UX Design</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>Software Engineering</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>Network Engineering</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>Data Analysis</li><li class="marquee-dot" aria-hidden="true">✦</li>
+          <li>Problem Solving</li><li class="marquee-dot" aria-hidden="true">✦</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- =========================================================
          2. ABOUT ME
          ========================================================= -->
-    <section class="section section--white" id="about">
-      <div class="container">
+    <section class="relative overflow-hidden bg-white py-[100px] max-[760px]:py-[76px]" id="about">
+      <div class="pointer-events-none absolute -right-24 top-16 h-72 w-72 animate-blob rounded-full bg-[radial-gradient(circle,rgb(242_227_216/0.8),transparent_70%)]" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute -left-20 bottom-24 h-72 w-72 animate-blob rounded-full bg-[radial-gradient(circle,rgb(239_230_216/0.65),transparent_70%)] [animation-delay:-8s]" aria-hidden="true"></div>
+      <div class="wrap relative">
 
-        <div class="section-head" data-reveal>
+        <div class="mx-auto mb-[46px] max-w-[660px] text-center max-[760px]:mb-[34px]" data-reveal>
           <p class="section-label">01 — About</p>
           <h2 class="section-title">A little <em>about me</em></h2>
           <p class="section-sub">
@@ -160,326 +210,485 @@
           </p>
         </div>
 
-        <div class="about-grid">
+        <!-- Animated highlights -->
+        <div class="stagger mb-[58px] grid grid-cols-4 gap-4 max-[1024px]:grid-cols-2 max-[760px]:mb-[42px] max-[520px]:grid-cols-1" data-reveal>
+          <div class="spotlight group relative overflow-hidden rounded-[20px] border border-line bg-cream p-5 text-center transition-all duration-300 ease-soft hover:-translate-y-1 hover:border-accent/30 hover:bg-white hover:shadow-card">
+            <p class="relative z-10 font-serif text-[2.1rem] font-semibold leading-none tracking-[-0.03em] text-accent">
+              <span data-count-to="3">0</span><span>+</span>
+            </p>
+            <p class="relative z-10 mt-2 text-[0.68rem] font-bold uppercase tracking-[0.15em] text-muted">Years of experience</p>
+          </div>
+          <div class="spotlight group relative overflow-hidden rounded-[20px] border border-line bg-cream p-5 text-center transition-all duration-300 ease-soft hover:-translate-y-1 hover:border-accent/30 hover:bg-white hover:shadow-card">
+            <p class="relative z-10 font-serif text-[2.1rem] font-semibold leading-none tracking-[-0.03em] text-accent">
+              <span data-count-to="3">0</span>
+            </p>
+            <p class="relative z-10 mt-2 text-[0.68rem] font-bold uppercase tracking-[0.15em] text-muted">Professional roles</p>
+          </div>
+          <div class="spotlight group relative overflow-hidden rounded-[20px] border border-line bg-cream p-5 text-center transition-all duration-300 ease-soft hover:-translate-y-1 hover:border-accent/30 hover:bg-white hover:shadow-card">
+            <p class="relative z-10 font-serif text-[2.1rem] font-semibold leading-none tracking-[-0.03em] text-accent">
+              <span data-count-to="3">0</span>
+            </p>
+            <p class="relative z-10 mt-2 text-[0.68rem] font-bold uppercase tracking-[0.15em] text-muted">Qualifications</p>
+          </div>
+          <div class="spotlight group relative overflow-hidden rounded-[20px] border border-line bg-cream p-5 text-center transition-all duration-300 ease-soft hover:-translate-y-1 hover:border-accent/30 hover:bg-white hover:shadow-card">
+            <p class="relative z-10 font-serif text-[2.1rem] font-semibold leading-none tracking-[-0.03em] text-accent">
+              <span data-count-to="8">0</span><span>+</span>
+            </p>
+            <p class="relative z-10 mt-2 text-[0.68rem] font-bold uppercase tracking-[0.15em] text-muted">Core workplace skills</p>
+          </div>
+        </div>
 
-          <div class="about-copy" data-reveal>
-            <p class="lead">
-              An enthusiastic IT undergraduate with experience in administrative
-              operations, office management, scheduling, document management and
-              customer communication.
+        <div class="grid grid-cols-[minmax(0,1.12fr)_minmax(0,0.88fr)] items-start gap-[60px] max-[1024px]:grid-cols-1 max-[1024px]:gap-9">
+
+          <div data-reveal="left">
+            <p class="mb-[18px] text-[1.15rem] leading-[1.8] text-navy">
+              Hello! I'm an enthusiastic
+              <strong class="font-semibold text-navy">Bachelor of Applied Information Technology undergraduate at SLTC Research University</strong>,
+              with a strong passion for technology and innovation.
             </p>
 
-            <p>
-              Currently pursuing a Bachelor's Degree in Applied Information Technology,
-              I combine day-to-day office experience with a growing interest in
-              technology, web development and digital security.
+            <p class="mb-4 text-muted">
+              I enjoy exploring different areas of IT, including Software Engineering,
+              Web Development, UI/UX Design, Network Engineering and Data Analytics.
+              I have hands-on experience working with programming languages, development
+              tools and database technologies through academic and personal projects.
             </p>
 
-            <p>
-              I enjoy work that needs both care and structure — whether that is keeping
-              records accurate at the office or learning how a web page is put together,
-              line by line.
+            <p class="mb-4 text-muted">
+              With a combination of technical knowledge, creativity and strong organisational
+              skills, I am always eager to learn, explore new technologies and improve my
+              abilities.
             </p>
 
-            <h3 class="mini-heading">What I'm interested in</h3>
-            <ul class="chip-list">
-              <li class="chip">Information Technology</li>
-              <li class="chip">Web Development</li>
-              <li class="chip">Graphic Design</li>
-              <li class="chip">Professional Development</li>
+            <p class="mb-4 text-muted">
+              I am actively seeking an <strong class="font-semibold text-navy">IT internship opportunity</strong>
+              where I can gain practical industry experience, collaborate with professionals,
+              contribute to meaningful projects and develop my career in the technology sector.
+            </p>
+
+            <p class="mb-4 font-semibold text-navy">
+              My goal is to turn my passion for technology into meaningful solutions while
+              continuously growing as an IT professional.
+            </p>
+
+            <h3 class="mb-[13px] mt-7 text-[1.06rem]">What I bring to a team</h3>
+            <ul class="flex flex-wrap gap-2">
+              <li class="rounded-full border border-line bg-cream px-3.5 py-[7px] text-[0.82rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/45 hover:bg-accent-soft hover:text-accent-dark">Python &amp; Java</li>
+              <li class="rounded-full border border-line bg-cream px-3.5 py-[7px] text-[0.82rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/45 hover:bg-accent-soft hover:text-accent-dark">JavaScript &amp; Node.js</li>
+              <li class="rounded-full border border-line bg-cream px-3.5 py-[7px] text-[0.82rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/45 hover:bg-accent-soft hover:text-accent-dark">HTML &amp; CSS</li>
+              <li class="rounded-full border border-line bg-cream px-3.5 py-[7px] text-[0.82rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/45 hover:bg-accent-soft hover:text-accent-dark">UI/UX Design (Figma)</li>
+              <li class="rounded-full border border-line bg-cream px-3.5 py-[7px] text-[0.82rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/45 hover:bg-accent-soft hover:text-accent-dark">Database Management</li>
+              <li class="rounded-full border border-line bg-cream px-3.5 py-[7px] text-[0.82rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/45 hover:bg-accent-soft hover:text-accent-dark">Git &amp; GitHub</li>
+              <li class="rounded-full border border-line bg-cream px-3.5 py-[7px] text-[0.82rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/45 hover:bg-accent-soft hover:text-accent-dark">Creative Problem Solving</li>
+              <li class="rounded-full border border-line bg-cream px-3.5 py-[7px] text-[0.82rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/45 hover:bg-accent-soft hover:text-accent-dark">Strong Organisation</li>
             </ul>
 
-            <h3 class="mini-heading">Where I'm heading</h3>
-            <ul class="goal-list">
-              <li>
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-                Grow into a role that combines administration with web development.
+            <h3 class="mb-[13px] mt-7 text-[1.06rem]">Where I'm heading</h3>
+            <ul class="text-[0.93rem] text-muted">
+              <li class="mb-[9px] flex items-start gap-2.5">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="mt-1 shrink-0 text-accent" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                Secure an IT internship where I can gain practical industry experience and contribute to meaningful projects.
               </li>
-              <li>
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-                Build a portfolio of real, useful web projects.
+              <li class="mb-[9px] flex items-start gap-2.5">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="mt-1 shrink-0 text-accent" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                Grow my skills in software engineering, web development, UI/UX design, network engineering and data analytics.
               </li>
-              <li>
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-                Keep learning — from good design to digital security.
+              <li class="mb-[9px] flex items-start gap-2.5">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="mt-1 shrink-0 text-accent" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                Turn my passion for technology into meaningful solutions while continuously growing as an IT professional.
               </li>
             </ul>
           </div>
 
-          <aside class="glance-card" data-reveal>
-            <div class="glance-head">
-              <span class="glance-mark" aria-hidden="true">FH</span>
+          <aside class="spotlight sticky top-[104px] overflow-hidden rounded-[26px] border border-line bg-cream p-[26px] shadow-soft transition-all duration-300 hover:-translate-y-1 hover:shadow-card max-[1024px]:static" data-reveal="right">
+            <div class="relative z-10 flex items-center gap-3 border-b border-line pb-[18px]">
+              <span class="grid h-[46px] w-[46px] place-items-center rounded-xl bg-gradient-to-br from-navy to-navy-soft font-serif text-base text-on-navy" aria-hidden="true">FH</span>
               <div>
-                <strong>At a glance</strong>
-                <small>Quick facts</small>
+                <strong class="block font-serif text-[1.05rem] font-semibold">At a glance</strong>
+                <small class="block text-[0.62rem] uppercase tracking-[0.12em] text-muted-light">Quick facts</small>
               </div>
             </div>
 
-            <dl class="glance-list">
-              <div>
-                <dt>Location</dt>
-                <dd>Hemmathagama, Sri Lanka</dd>
+            <dl class="relative z-10 mt-1">
+              <div class="border-b border-line-soft py-[13px]">
+                <dt class="mb-[3px] text-[0.62rem] font-semibold uppercase tracking-[0.13em] text-muted-light">Current role</dt>
+                <dd class="text-[0.92rem] font-semibold text-navy">Freelancer</dd>
               </div>
-              <div>
-                <dt>Studying</dt>
-                <dd>BSc Applied Information Technology</dd>
+              <div class="border-b border-line-soft py-[13px]">
+                <dt class="mb-[3px] text-[0.62rem] font-semibold uppercase tracking-[0.13em] text-muted-light">Recent role</dt>
+                <dd class="text-[0.92rem] font-semibold text-navy">Secretary, Loyal Global Travels (Pvt) Ltd</dd>
               </div>
-              <div>
-                <dt>Working as</dt>
-                <dd>Secretary, Loyal Global Travels</dd>
+              <div class="border-b border-line-soft py-[13px]">
+                <dt class="mb-[3px] text-[0.62rem] font-semibold uppercase tracking-[0.13em] text-muted-light">Previous role</dt>
+                <dd class="text-[0.92rem] font-semibold text-navy">Account Assistant, Star Home Solution</dd>
               </div>
-              <div>
-                <dt>Focus</dt>
-                <dd>Web development &amp; digital security</dd>
+              <div class="border-b border-line-soft py-[13px]">
+                <dt class="mb-[3px] text-[0.62rem] font-semibold uppercase tracking-[0.13em] text-muted-light">Studying</dt>
+                <dd class="text-[0.92rem] font-semibold text-navy">BSc Applied Information Technology</dd>
+              </div>
+              <div class="border-b border-line-soft py-[13px]">
+                <dt class="mb-[3px] text-[0.62rem] font-semibold uppercase tracking-[0.13em] text-muted-light">Location</dt>
+                <dd class="text-[0.92rem] font-semibold text-navy">Hemmathagama, Sri Lanka</dd>
+              </div>
+              <div class="border-b border-line-soft py-[13px]">
+                <dt class="mb-[3px] text-[0.62rem] font-semibold uppercase tracking-[0.13em] text-muted-light">Interested in</dt>
+                <dd class="text-[0.92rem] font-semibold text-navy">Software Engineering, Web Development, UI/UX Design, Network Engineering &amp; Data Analysis</dd>
+              </div>
+              <div class="py-[13px]">
+                <dt class="mb-[3px] text-[0.62rem] font-semibold uppercase tracking-[0.13em] text-muted-light">Open to</dt>
+                <dd class="text-[0.92rem] font-semibold text-navy">IT internships &amp; freelance projects</dd>
               </div>
             </dl>
 
-            <a href="#contact" class="glance-cta">
+            <a href="#contact" class="group/cta relative z-10 mt-4 inline-flex items-center gap-2 text-[0.84rem] font-semibold text-accent transition-all duration-300 ease-soft hover:gap-3">
               Let's get in touch
-              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="transition-transform duration-300 group-hover/cta:translate-x-0.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
           </aside>
 
-        </div>
-
-        <!-- Internship roles I am seeking -->
-        <div class="roles-block" data-reveal>
-          <div class="roles-head">
-            <div>
-              <p class="section-label">Open to opportunities</p>
-              <h3 class="roles-title">Internship roles I'm <em>targeting</em></h3>
-            </div>
-            <p class="roles-sub">Roles I am seeking and the skills relevant to each.</p>
-          </div>
-
-          <ul class="roles-grid">
-            <li class="role-card">
-              <div class="role-top">
-                <span class="role-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-5 4 5 4M16 8l5 4-5 4M13.5 5l-3 14"/></svg>
-                </span>
-                <h4>Software Developer Intern</h4>
-              </div>
-              <ul class="role-skills">
-                <li>Java</li>
-                <li>Python</li>
-              </ul>
-            </li>
-
-            <li class="role-card">
-              <div class="role-top">
-                <span class="role-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18Z"/></svg>
-                </span>
-                <h4>Web Developer Intern</h4>
-              </div>
-              <ul class="role-skills">
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>PHP</li>
-              </ul>
-            </li>
-
-            <li class="role-card">
-              <div class="role-top">
-                <span class="role-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M13 15h4"/></svg>
-                </span>
-                <h4>Python Developer Intern</h4>
-              </div>
-              <ul class="role-skills">
-                <li>Python</li>
-                <li>SQLite</li>
-              </ul>
-            </li>
-
-            <li class="role-card">
-              <div class="role-top">
-                <span class="role-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19 7-7 3 3-7 7-3-3Z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5Z"/><circle cx="11" cy="11" r="2"/></svg>
-                </span>
-                <h4>UI/UX Design Intern</h4>
-              </div>
-              <ul class="role-skills">
-                <li>Figma</li>
-                <li>UI/UX</li>
-              </ul>
-            </li>
-
-            <li class="role-card">
-              <div class="role-top">
-                <span class="role-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 14h3v6H6a2 2 0 0 1-2-2v-4ZM20 14h-3v6h1a2 2 0 0 0 2-2v-4Z"/></svg>
-                </span>
-                <h4>IT Support Intern</h4>
-              </div>
-              <ul class="role-skills">
-                <li>Troubleshooting</li>
-                <li>Computer Fundamentals</li>
-              </ul>
-            </li>
-
-            <li class="role-card">
-              <div class="role-top">
-                <span class="role-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 17v-5M12 17V8M17 17V5"/></svg>
-                </span>
-                <h4>Data Analyst Intern</h4>
-              </div>
-              <ul class="role-skills">
-                <li>Python</li>
-                <li>Pandas</li>
-                <li>Power BI</li>
-              </ul>
-            </li>
-          </ul>
         </div>
       </div>
     </section>
 
     <!-- =========================================================
-         3. SKILLS
+         3. PROFESSIONAL EXPERIENCE
          ========================================================= -->
-    <section class="section section--beige" id="skills">
-      <div class="container">
+    <section class="on-dark relative overflow-hidden bg-navy py-[110px] text-on-navy max-[760px]:py-[80px]" id="experience">
+      <!-- Animated night-sky glows -->
+      <div class="pointer-events-none absolute -right-[140px] -top-[160px] h-[560px] w-[560px] animate-blob rounded-full bg-[radial-gradient(circle,rgb(228_184_150/0.18),transparent_68%)]" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute -bottom-[180px] -left-[140px] h-[480px] w-[480px] animate-blob rounded-full bg-[radial-gradient(circle,rgb(156_92_60/0.2),transparent_68%)] [animation-delay:-9s]" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute left-1/2 top-1/2 h-[620px] w-[620px] -translate-x-1/2 -translate-y-1/2 animate-spin-slow rounded-full bg-[conic-gradient(from_90deg,transparent_0deg,rgb(228_184_150/0.08)_80deg,transparent_170deg,rgb(228_184_150/0.06)_260deg,transparent_350deg)] blur-3xl" aria-hidden="true"></div>
 
-        <div class="section-head" data-reveal>
-          <p class="section-label">02 — Skills</p>
-          <h2 class="section-title">The skills I <em>bring</em></h2>
+      <div class="wrap relative">
+
+        <div class="mx-auto mb-[58px] max-w-[680px] text-center max-[760px]:mb-[42px]" data-reveal>
+          <p class="section-label">02 — Experience</p>
+          <h2 class="section-title">Where I've <em>worked</em></h2>
           <p class="section-sub">
-            A practical mix of office experience and technical skills, built through work and study.
+            From office administration and accounting to independent freelance work —
+            a path built on accuracy, care and clear communication.
           </p>
         </div>
 
-        <div class="skills-panels">
+        <div class="timeline relative mx-auto max-w-[920px]" id="timeline">
+          <!-- Animated progress rail -->
+          <div class="timeline-rail" aria-hidden="true">
+            <span class="timeline-progress" id="timelineProgress"></span>
+          </div>
 
-          <!-- Administrative skills -->
-          <div class="skills-panel" data-reveal>
-            <div class="panel-head">
-              <h3>Administrative Skills</h3>
-              <p>Built through day-to-day work in busy offices.</p>
+          <!-- Role 1: Freelancer (current) -->
+          <article class="timeline-item relative pb-[34px] pl-[74px] max-[640px]:pl-[52px]" data-reveal>
+            <span class="timeline-node" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </span>
+
+            <div class="timeline-card spotlight relative overflow-hidden rounded-[26px] border border-white/10 bg-white/[0.055] p-7 backdrop-blur-sm transition-all duration-500 ease-soft hover:-translate-y-1 hover:border-accent-light/35 hover:bg-white/[0.075] hover:shadow-[0_34px_60px_-34px_rgb(0_0_0/0.7)] max-[640px]:p-[22px]">
+              <div class="relative z-10 flex flex-wrap items-start justify-between gap-4">
+                <div>
+                  <p class="flex flex-wrap items-center gap-2 text-[0.68rem] font-bold uppercase tracking-[0.2em] text-accent-light">
+                    2026 — Present
+                    <span class="inline-flex items-center gap-1.5 rounded-full border border-[#7BD3A4]/30 bg-[#7BD3A4]/10 px-2.5 py-1 text-[0.58rem] tracking-[0.12em] text-[#9BE3BD]">
+                      <span class="h-1.5 w-1.5 animate-pulse rounded-full bg-[#7BD3A4]" aria-hidden="true"></span>
+                      Current role
+                    </span>
+                  </p>
+                  <h3 class="mt-2.5 text-[1.6rem] text-on-navy max-[640px]:text-[1.38rem]">Freelancer</h3>
+                  <p class="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-[0.93rem] text-on-navy/70">
+                    <span class="font-semibold text-on-navy">Independent</span>
+                    <span class="text-accent-light/60" aria-hidden="true">·</span>
+                    <span class="inline-flex items-center gap-1.5">
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent-light" aria-hidden="true"><path d="M21 10c0 6-9 12-9 12S3 16 3 10a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                      Hemmathagama, Sri Lanka
+                    </span>
+                  </p>
+                </div>
+              </div>
+
+              <ul class="dot-list relative z-10 mt-5 grid gap-2.5 text-[0.9rem] leading-[1.65] text-on-navy/70 max-[760px]:grid-cols-1 sm:grid-cols-2">
+                <li>Working independently on freelance projects while continuing my IT degree.</li>
+                <li>Supporting clients with administrative tasks, document management and digital work.</li>
+                <li>Managing my own schedule, deadlines and project records with care and accuracy.</li>
+                <li>Communicating clearly with clients to understand requirements and deliver on time.</li>
+              </ul>
+
+              <ul class="relative z-10 mt-5 flex flex-wrap gap-2">
+                <li class="rounded-full border border-white/10 bg-white/[0.05] px-3 py-1 text-[0.7rem] font-medium text-on-navy/70">Administrative Support</li>
+                <li class="rounded-full border border-white/10 bg-white/[0.05] px-3 py-1 text-[0.7rem] font-medium text-on-navy/70">Document Management</li>
+                <li class="rounded-full border border-white/10 bg-white/[0.05] px-3 py-1 text-[0.7rem] font-medium text-on-navy/70">Graphic Design</li>
+                <li class="rounded-full border border-white/10 bg-white/[0.05] px-3 py-1 text-[0.7rem] font-medium text-on-navy/70">Web Development</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Role 2: Secretary -->
+          <article class="timeline-item relative pb-[34px] pl-[74px] max-[640px]:pl-[52px]" data-reveal>
+            <span class="timeline-node" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></svg>
+            </span>
+
+            <div class="timeline-card spotlight relative overflow-hidden rounded-[26px] border border-white/10 bg-white/[0.055] p-7 backdrop-blur-sm transition-all duration-500 ease-soft hover:-translate-y-1 hover:border-accent-light/35 hover:bg-white/[0.075] hover:shadow-[0_34px_60px_-34px_rgb(0_0_0/0.7)] max-[640px]:p-[22px]">
+              <div class="relative z-10 flex flex-wrap items-start justify-between gap-4">
+                <div>
+                  <p class="text-[0.68rem] font-bold uppercase tracking-[0.2em] text-accent-light">Dec 2023 — May 2026</p>
+                  <h3 class="mt-2.5 text-[1.6rem] text-on-navy max-[640px]:text-[1.38rem]">Secretary</h3>
+                  <p class="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-[0.93rem] text-on-navy/70">
+                    <span class="font-semibold text-on-navy">Loyal Global Travels (Pvt) Ltd</span>
+                    <span class="text-accent-light/60" aria-hidden="true">·</span>
+                    <span class="inline-flex items-center gap-1.5">
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent-light" aria-hidden="true"><path d="M21 10c0 6-9 12-9 12S3 16 3 10a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                      Pilimathalawa, Sri Lanka
+                    </span>
+                  </p>
+                </div>
+              </div>
+
+              <ul class="dot-list relative z-10 mt-5 grid gap-2.5 text-[0.9rem] leading-[1.65] text-on-navy/70 max-[760px]:grid-cols-1 sm:grid-cols-2">
+                <li>Organised schedules and managed correspondence so daily office operations ran smoothly.</li>
+                <li>Coordinated meetings and events, keeping people informed and every detail on track.</li>
+                <li>Maintained accurate records and files for quick, dependable retrieval.</li>
+                <li>Facilitated communication between departments and handled confidential information with discretion.</li>
+              </ul>
+
+              <ul class="relative z-10 mt-5 flex flex-wrap gap-2">
+                <li class="rounded-full border border-white/10 bg-white/[0.05] px-3 py-1 text-[0.7rem] font-medium text-on-navy/70">Scheduling</li>
+                <li class="rounded-full border border-white/10 bg-white/[0.05] px-3 py-1 text-[0.7rem] font-medium text-on-navy/70">Correspondence</li>
+                <li class="rounded-full border border-white/10 bg-white/[0.05] px-3 py-1 text-[0.7rem] font-medium text-on-navy/70">Records &amp; Filing</li>
+                <li class="rounded-full border border-white/10 bg-white/[0.05] px-3 py-1 text-[0.7rem] font-medium text-on-navy/70">Event Coordination</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Role 3: Account Assistant -->
+          <article class="timeline-item relative pb-[6px] pl-[74px] max-[640px]:pl-[52px]" data-reveal>
+            <span class="timeline-node" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+            </span>
+
+            <div class="timeline-card spotlight relative overflow-hidden rounded-[26px] border border-white/10 bg-white/[0.055] p-7 backdrop-blur-sm transition-all duration-500 ease-soft hover:-translate-y-1 hover:border-accent-light/35 hover:bg-white/[0.075] hover:shadow-[0_34px_60px_-34px_rgb(0_0_0/0.7)] max-[640px]:p-[22px]">
+              <div class="relative z-10 flex flex-wrap items-start justify-between gap-4">
+                <div>
+                  <p class="text-[0.68rem] font-bold uppercase tracking-[0.2em] text-accent-light">Sep 2023 — Dec 2023</p>
+                  <h3 class="mt-2.5 text-[1.6rem] text-on-navy max-[640px]:text-[1.38rem]">Account Assistant</h3>
+                  <p class="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-[0.93rem] text-on-navy/70">
+                    <span class="font-semibold text-on-navy">Star Home Solution</span>
+                    <span class="text-accent-light/60" aria-hidden="true">·</span>
+                    <span class="inline-flex items-center gap-1.5">
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent-light" aria-hidden="true"><path d="M21 10c0 6-9 12-9 12S3 16 3 10a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                      Mawanella, Sri Lanka
+                    </span>
+                  </p>
+                </div>
+              </div>
+
+              <ul class="dot-list relative z-10 mt-5 grid gap-2.5 text-[0.9rem] leading-[1.65] text-on-navy/70 max-[760px]:grid-cols-1 sm:grid-cols-2">
+                <li>Processed invoices and payment requests accurately and on time.</li>
+                <li>Reconciled account statements and maintained organised financial records.</li>
+                <li>Resolved billing discrepancies with internal teams, improving invoice accuracy.</li>
+                <li>Prepared routine financial reports and monitored expenses against company policy.</li>
+              </ul>
+
+              <ul class="relative z-10 mt-5 flex flex-wrap gap-2">
+                <li class="rounded-full border border-white/10 bg-white/[0.05] px-3 py-1 text-[0.7rem] font-medium text-on-navy/70">Invoicing</li>
+                <li class="rounded-full border border-white/10 bg-white/[0.05] px-3 py-1 text-[0.7rem] font-medium text-on-navy/70">Reconciliation</li>
+                <li class="rounded-full border border-white/10 bg-white/[0.05] px-3 py-1 text-[0.7rem] font-medium text-on-navy/70">Financial Reporting</li>
+                <li class="rounded-full border border-white/10 bg-white/[0.05] px-3 py-1 text-[0.7rem] font-medium text-on-navy/70">Filing Systems</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="mt-12 flex flex-wrap items-center justify-center gap-4" data-reveal>
+          <a href="#contact" class="btn btn-light">
+            Let's work together
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="assets/cv/fathima-hasna-cv.pdf" class="inline-flex items-center gap-2 rounded-full border border-white/20 px-5 py-3 text-[0.9rem] font-semibold text-on-navy transition-all duration-300 ease-soft hover:-translate-y-0.5 hover:border-accent-light/60 hover:bg-white/5" download>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 11l5 5 5-5M4 21h16"/></svg>
+            Download Full CV
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. SKILLS
+         ========================================================= -->
+    <section class="relative overflow-hidden bg-beige py-[100px] max-[760px]:py-[76px]" id="skills">
+      <div class="pointer-events-none absolute -left-24 top-24 h-80 w-80 animate-blob rounded-full bg-[radial-gradient(circle,rgb(228_184_150/0.25),transparent_70%)]" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute -bottom-24 -right-20 h-96 w-96 animate-blob rounded-full bg-[radial-gradient(circle,rgb(255_255_255/0.7),transparent_70%)] [animation-delay:-9s]" aria-hidden="true"></div>
+      <div class="wrap relative">
+
+        <div class="mx-auto mb-[58px] max-w-[660px] text-center max-[760px]:mb-[42px]" data-reveal>
+          <p class="section-label">03 — Skills</p>
+          <h2 class="section-title">The skills I <em>bring</em></h2>
+          <p class="section-sub">
+            A practical mix of workplace strengths and technical skills, built through work and study.
+          </p>
+        </div>
+
+        <div class="stagger grid gap-6">
+
+          <!-- Administrative / workplace skills -->
+          <div class="rounded-[26px] border border-line bg-white p-[30px] shadow-soft transition-shadow duration-300 hover:shadow-card max-[760px]:p-[22px]" data-reveal>
+            <div class="mb-6 flex flex-wrap items-end justify-between gap-x-7 gap-y-2.5">
+              <h3 class="text-[1.42rem] max-[760px]:text-[1.28rem]">Administrative &amp; Workplace Skills</h3>
+              <p class="max-w-[44ch] text-[0.87rem] text-muted">Reliable, organised habits that keep work moving.</p>
             </div>
 
-            <ul class="skill-cards">
-              <li class="skill-card">
-                <span class="skill-icon" aria-hidden="true">
+            <ul class="grid grid-cols-3 gap-3.5 max-[1024px]:grid-cols-2 max-[760px]:grid-cols-1">
+              <li class="group flex items-start gap-[13px] rounded-2xl border border-line-soft bg-card p-[18px] transition-all duration-300 ease-soft hover:-translate-y-[3px] hover:border-accent/30 hover:bg-white hover:shadow-card">
+                <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-beige text-accent transition-all duration-300 group-hover:-rotate-6 group-hover:scale-110 group-hover:bg-navy group-hover:text-on-navy" aria-hidden="true">
                   <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg>
                 </span>
                 <div>
-                  <h4>Organization</h4>
-                  <p>Keeping schedules, records and priorities in order.</p>
+                  <h4 class="mb-[3px] text-[0.98rem]">Organization</h4>
+                  <p class="text-[0.81rem] leading-[1.5] text-muted">Keeping schedules, records and priorities in order.</p>
                 </div>
               </li>
 
-              <li class="skill-card">
-                <span class="skill-icon" aria-hidden="true">
+              <li class="group flex items-start gap-[13px] rounded-2xl border border-line-soft bg-card p-[18px] transition-all duration-300 ease-soft hover:-translate-y-[3px] hover:border-accent/30 hover:bg-white hover:shadow-card">
+                <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-beige text-accent transition-all duration-300 group-hover:-rotate-6 group-hover:scale-110 group-hover:bg-navy group-hover:text-on-navy" aria-hidden="true">
                   <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
                 </span>
                 <div>
-                  <h4>Document Management</h4>
-                  <p>Accurate filing, quick retrieval and safe handling.</p>
+                  <h4 class="mb-[3px] text-[0.98rem]">Document Management</h4>
+                  <p class="text-[0.81rem] leading-[1.5] text-muted">Accurate filing, quick retrieval and safe handling.</p>
                 </div>
               </li>
 
-              <li class="skill-card">
-                <span class="skill-icon" aria-hidden="true">
+              <li class="group flex items-start gap-[13px] rounded-2xl border border-line-soft bg-card p-[18px] transition-all duration-300 ease-soft hover:-translate-y-[3px] hover:border-accent/30 hover:bg-white hover:shadow-card">
+                <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-beige text-accent transition-all duration-300 group-hover:-rotate-6 group-hover:scale-110 group-hover:bg-navy group-hover:text-on-navy" aria-hidden="true">
                   <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="9" r="2.5"/><path d="M6 7.5v9M18 11.5c0 3-4 3-6 4.5"/></svg>
                 </span>
                 <div>
-                  <h4>Decision Making</h4>
-                  <p>Weighing options calmly and choosing what works.</p>
+                  <h4 class="mb-[3px] text-[0.98rem]">Decision Making</h4>
+                  <p class="text-[0.81rem] leading-[1.5] text-muted">Weighing options calmly and choosing what works.</p>
                 </div>
               </li>
 
-              <li class="skill-card">
-                <span class="skill-icon" aria-hidden="true">
+              <li class="group flex items-start gap-[13px] rounded-2xl border border-line-soft bg-card p-[18px] transition-all duration-300 ease-soft hover:-translate-y-[3px] hover:border-accent/30 hover:bg-white hover:shadow-card">
+                <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-beige text-accent transition-all duration-300 group-hover:-rotate-6 group-hover:scale-110 group-hover:bg-navy group-hover:text-on-navy" aria-hidden="true">
                   <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="m3 6 1.5 1.5L7 5M3 12l1.5 1.5L7 11M3 18l1.5 1.5L7 17"/></svg>
                 </span>
                 <div>
-                  <h4>Multitasking</h4>
-                  <p>Juggling tasks without letting details slip.</p>
+                  <h4 class="mb-[3px] text-[0.98rem]">Multitasking</h4>
+                  <p class="text-[0.81rem] leading-[1.5] text-muted">Juggling tasks without letting details slip.</p>
                 </div>
               </li>
 
-              <li class="skill-card">
-                <span class="skill-icon" aria-hidden="true">
+              <li class="group flex items-start gap-[13px] rounded-2xl border border-line-soft bg-card p-[18px] transition-all duration-300 ease-soft hover:-translate-y-[3px] hover:border-accent/30 hover:bg-white hover:shadow-card">
+                <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-beige text-accent transition-all duration-300 group-hover:-rotate-6 group-hover:scale-110 group-hover:bg-navy group-hover:text-on-navy" aria-hidden="true">
                   <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
                 </span>
                 <div>
-                  <h4>Office Software</h4>
-                  <p>Word, Excel, email and everyday office tools.</p>
+                  <h4 class="mb-[3px] text-[0.98rem]">Office Software</h4>
+                  <p class="text-[0.81rem] leading-[1.5] text-muted">Word, Excel, email and everyday office tools.</p>
                 </div>
               </li>
 
-              <li class="skill-card">
-                <span class="skill-icon" aria-hidden="true">
+              <li class="group flex items-start gap-[13px] rounded-2xl border border-line-soft bg-card p-[18px] transition-all duration-300 ease-soft hover:-translate-y-[3px] hover:border-accent/30 hover:bg-white hover:shadow-card">
+                <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-beige text-accent transition-all duration-300 group-hover:-rotate-6 group-hover:scale-110 group-hover:bg-navy group-hover:text-on-navy" aria-hidden="true">
                   <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
                 </span>
                 <div>
-                  <h4>Event Coordination</h4>
-                  <p>Planning meetings and events from start to finish.</p>
+                  <h4 class="mb-[3px] text-[0.98rem]">Event Coordination</h4>
+                  <p class="text-[0.81rem] leading-[1.5] text-muted">Planning meetings and events from start to finish.</p>
                 </div>
               </li>
             </ul>
           </div>
 
           <!-- Technical skills -->
-          <div class="skills-panel" data-reveal>
-            <div class="panel-head">
-              <h3>Technical Interests &amp; Skills</h3>
-              <p>Areas I study, practise and want to grow in.</p>
+          <div class="rounded-[26px] border border-line bg-white p-[30px] shadow-soft transition-shadow duration-300 hover:shadow-card max-[760px]:p-[22px]" data-reveal>
+            <div class="mb-6 flex flex-wrap items-end justify-between gap-x-7 gap-y-2.5">
+              <h3 class="text-[1.42rem] max-[760px]:text-[1.28rem]">Technical Skills &amp; Interests</h3>
+              <p class="max-w-[44ch] text-[0.87rem] text-muted">The tools I work with, and the areas I want to grow in.</p>
             </div>
 
-            <ul class="skill-cards skill-cards--tech">
-              <li class="skill-card">
-                <span class="skill-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19 7-7 3 3-7 7-3-3Z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5Z"/><path d="m2 2 7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg>
-                </span>
-                <div>
-                  <h4>Graphic Design</h4>
-                  <p>Layout, typography and colour — from my design certificate.</p>
-                </div>
-              </li>
+            <p class="mb-3 text-[0.62rem] font-semibold uppercase tracking-[0.13em] text-muted-light">Technical Skills</p>
+            <ul class="mb-6 flex flex-wrap gap-2">
+              <li class="rounded-full border border-line bg-cream px-3.5 py-[7px] text-[0.82rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/45 hover:bg-accent-soft hover:text-accent-dark">Python</li>
+              <li class="rounded-full border border-line bg-cream px-3.5 py-[7px] text-[0.82rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/45 hover:bg-accent-soft hover:text-accent-dark">Java</li>
+              <li class="rounded-full border border-line bg-cream px-3.5 py-[7px] text-[0.82rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/45 hover:bg-accent-soft hover:text-accent-dark">JavaScript</li>
+              <li class="rounded-full border border-line bg-cream px-3.5 py-[7px] text-[0.82rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/45 hover:bg-accent-soft hover:text-accent-dark">Node.js</li>
+              <li class="rounded-full border border-line bg-cream px-3.5 py-[7px] text-[0.82rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/45 hover:bg-accent-soft hover:text-accent-dark">HTML</li>
+              <li class="rounded-full border border-line bg-cream px-3.5 py-[7px] text-[0.82rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/45 hover:bg-accent-soft hover:text-accent-dark">CSS</li>
+              <li class="rounded-full border border-line bg-cream px-3.5 py-[7px] text-[0.82rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/45 hover:bg-accent-soft hover:text-accent-dark">Git &amp; GitHub</li>
+              <li class="rounded-full border border-line bg-cream px-3.5 py-[7px] text-[0.82rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/45 hover:bg-accent-soft hover:text-accent-dark">Figma</li>
+              <li class="rounded-full border border-line bg-cream px-3.5 py-[7px] text-[0.82rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/45 hover:bg-accent-soft hover:text-accent-dark">Database Management</li>
+            </ul>
 
-              <li class="skill-card">
-                <span class="skill-icon" aria-hidden="true">
+            <p class="mb-3 text-[0.62rem] font-semibold uppercase tracking-[0.13em] text-muted-light">Interested in</p>
+            <ul class="grid grid-cols-3 gap-3.5 max-[1024px]:grid-cols-2 max-[760px]:grid-cols-1">
+              <li class="group flex items-start gap-[13px] rounded-2xl border border-line-soft bg-card p-[18px] transition-all duration-300 ease-soft hover:-translate-y-[3px] hover:border-accent/30 hover:bg-white hover:shadow-card">
+                <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-beige text-accent transition-all duration-300 group-hover:-rotate-6 group-hover:scale-110 group-hover:bg-navy group-hover:text-on-navy" aria-hidden="true">
                   <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-5 4 5 4M16 8l5 4-5 4M13.5 5l-3 14"/></svg>
                 </span>
                 <div>
-                  <h4>Web Development</h4>
-                  <p>HTML, CSS and JavaScript — building my first projects.</p>
+                  <h4 class="mb-[3px] text-[0.98rem]">Software Engineering</h4>
+                  <p class="text-[0.81rem] leading-[1.5] text-muted">Building solutions with Python, Java and JavaScript fundamentals.</p>
                 </div>
               </li>
 
-              <li class="skill-card">
-                <span class="skill-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><circle cx="11.5" cy="11.5" r="2.5"/><path d="m13.5 13.5 2 2"/></svg>
+              <li class="group flex items-start gap-[13px] rounded-2xl border border-line-soft bg-card p-[18px] transition-all duration-300 ease-soft hover:-translate-y-[3px] hover:border-accent/30 hover:bg-white hover:shadow-card">
+                <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-beige text-accent transition-all duration-300 group-hover:-rotate-6 group-hover:scale-110 group-hover:bg-navy group-hover:text-on-navy" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M13 15h4"/></svg>
                 </span>
                 <div>
-                  <h4>Digital Forensics</h4>
-                  <p>An active interest in digital security and investigation.</p>
+                  <h4 class="mb-[3px] text-[0.98rem]">Web Developer</h4>
+                  <p class="text-[0.81rem] leading-[1.5] text-muted">Responsive pages and web apps with HTML, CSS, JavaScript and Node.js.</p>
+                </div>
+              </li>
+
+              <li class="group flex items-start gap-[13px] rounded-2xl border border-line-soft bg-card p-[18px] transition-all duration-300 ease-soft hover:-translate-y-[3px] hover:border-accent/30 hover:bg-white hover:shadow-card">
+                <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-beige text-accent transition-all duration-300 group-hover:-rotate-6 group-hover:scale-110 group-hover:bg-navy group-hover:text-on-navy" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19 7-7 3 3-7 7-3-3Z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5Z"/><path d="m2 2 7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg>
+                </span>
+                <div>
+                  <h4 class="mb-[3px] text-[0.98rem]">UI/UX Design</h4>
+                  <p class="text-[0.81rem] leading-[1.5] text-muted">Wireframes and user-friendly interfaces designed in Figma.</p>
+                </div>
+              </li>
+
+              <li class="group flex items-start gap-[13px] rounded-2xl border border-line-soft bg-card p-[18px] transition-all duration-300 ease-soft hover:-translate-y-[3px] hover:border-accent/30 hover:bg-white hover:shadow-card">
+                <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-beige text-accent transition-all duration-300 group-hover:-rotate-6 group-hover:scale-110 group-hover:bg-navy group-hover:text-on-navy" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="9" r="2.5"/><path d="M6 7.5v9M18 11.5c0 3-4 3-6 4.5"/></svg>
+                </span>
+                <div>
+                  <h4 class="mb-[3px] text-[0.98rem]">Network Engineering</h4>
+                  <p class="text-[0.81rem] leading-[1.5] text-muted">Interested in networking, infrastructure and connected systems.</p>
+                </div>
+              </li>
+
+              <li class="group flex items-start gap-[13px] rounded-2xl border border-line-soft bg-card p-[18px] transition-all duration-300 ease-soft hover:-translate-y-[3px] hover:border-accent/30 hover:bg-white hover:shadow-card">
+                <span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-beige text-accent transition-all duration-300 group-hover:-rotate-6 group-hover:scale-110 group-hover:bg-navy group-hover:text-on-navy" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+                </span>
+                <div>
+                  <h4 class="mb-[3px] text-[0.98rem]">Python / Data Analyst Intern</h4>
+                  <p class="text-[0.81rem] leading-[1.5] text-muted">Analysing data and turning numbers into clear insights with Python.</p>
                 </div>
               </li>
             </ul>
           </div>
 
           <!-- Professional / soft skills -->
-          <div class="skills-panel" data-reveal>
-            <div class="panel-head">
-              <h3>Professional Skills</h3>
-              <p>The working habits that make me easy to work with.</p>
+          <div class="rounded-[26px] border border-line bg-white p-[30px] shadow-soft transition-shadow duration-300 hover:shadow-card max-[760px]:p-[22px]" data-reveal>
+            <div class="mb-6 flex flex-wrap items-end justify-between gap-x-7 gap-y-2.5">
+              <h3 class="text-[1.42rem] max-[760px]:text-[1.28rem]">Professional Skills</h3>
+              <p class="max-w-[44ch] text-[0.87rem] text-muted">The working habits that make me easy to work with.</p>
             </div>
 
-            <ul class="soft-skill-list">
-              <li>Problem Solving</li>
-              <li>Teamwork and Collaboration</li>
-              <li>Communication Skills</li>
-              <li>Time Management</li>
-              <li>Critical Thinking</li>
-              <li>Multitasking</li>
-              <li>Organization</li>
-              <li>Adaptability</li>
+            <ul class="flex flex-wrap gap-[9px]">
+              <li class="dot-chip inline-flex items-center gap-[7px] rounded-full border border-line bg-card px-4 py-2 text-[0.84rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/35 hover:bg-accent-soft hover:text-accent-dark">Problem Solving</li>
+              <li class="dot-chip inline-flex items-center gap-[7px] rounded-full border border-line bg-card px-4 py-2 text-[0.84rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/35 hover:bg-accent-soft hover:text-accent-dark">Teamwork and Collaboration</li>
+              <li class="dot-chip inline-flex items-center gap-[7px] rounded-full border border-line bg-card px-4 py-2 text-[0.84rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/35 hover:bg-accent-soft hover:text-accent-dark">Communication Skills</li>
+              <li class="dot-chip inline-flex items-center gap-[7px] rounded-full border border-line bg-card px-4 py-2 text-[0.84rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/35 hover:bg-accent-soft hover:text-accent-dark">Time Management</li>
+              <li class="dot-chip inline-flex items-center gap-[7px] rounded-full border border-line bg-card px-4 py-2 text-[0.84rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/35 hover:bg-accent-soft hover:text-accent-dark">Critical Thinking</li>
+              <li class="dot-chip inline-flex items-center gap-[7px] rounded-full border border-line bg-card px-4 py-2 text-[0.84rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/35 hover:bg-accent-soft hover:text-accent-dark">Multitasking</li>
+              <li class="dot-chip inline-flex items-center gap-[7px] rounded-full border border-line bg-card px-4 py-2 text-[0.84rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/35 hover:bg-accent-soft hover:text-accent-dark">Organization</li>
+              <li class="dot-chip inline-flex items-center gap-[7px] rounded-full border border-line bg-card px-4 py-2 text-[0.84rem] font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-accent/35 hover:bg-accent-soft hover:text-accent-dark">Adaptability</li>
             </ul>
           </div>
 
@@ -488,93 +697,110 @@
     </section>
 
     <!-- =========================================================
-         4. PROJECTS
-         These cards describe work in progress. When a project is
-         finished, update its title, image, description and tech,
-         then add a "View Project" link at the bottom.
+         5. PROJECTS
+         Project 1 is the LANKA_STORE Shop Inventory & Billing
+         application (source on GitHub). The other two cards
+         describe work in progress — update their title, image,
+         description and tech, then add a "View Project" link
+         at the bottom when they are ready.
          ========================================================= -->
-    <section class="section section--white" id="projects">
-      <div class="container">
+    <section class="relative overflow-hidden bg-white py-[100px] max-[760px]:py-[76px]" id="projects">
+      <div class="pointer-events-none absolute -right-32 top-32 h-96 w-96 animate-blob rounded-full bg-[radial-gradient(circle,rgb(242_227_216/0.75),transparent_70%)]" aria-hidden="true"></div>
+      <div class="wrap relative">
 
-        <div class="section-head" data-reveal>
-          <p class="section-label">03 — Projects</p>
-          <h2 class="section-title">Projects I'm <em>building</em></h2>
+        <div class="mx-auto mb-[58px] max-w-[660px] text-center max-[760px]:mb-[42px]" data-reveal>
+          <p class="section-label">04 — Projects</p>
+          <h2 class="section-title">Things I've <em>built</em></h2>
           <p class="section-sub">
-            The next step in my journey — academic and personal work that will
-            appear here as each project is completed.
+            A growing collection of academic and personal work — from a shop
+            inventory app to graphic design and this portfolio.
           </p>
         </div>
 
-        <div class="projects-grid">
+        <div class="stagger grid grid-cols-3 gap-6 max-[1024px]:grid-cols-2 max-[760px]:grid-cols-1">
 
-          <!-- Project 1 -->
-          <article class="project-card" data-reveal>
-            <div class="project-media">
-              <img src="assets/images/project-web.svg" alt="Illustration of a responsive website layout" width="1200" height="800" loading="lazy" />
-              <span class="project-badge project-badge--active">In development</span>
+          <!-- Project 1 — LANKA_STORE (GitHub) -->
+          <article class="tilt spotlight group flex flex-col overflow-hidden rounded-[22px] border border-line bg-card hover:border-accent/30 hover:bg-white hover:shadow-card" data-reveal>
+            <div class="relative aspect-[3/2] overflow-hidden border-b border-line-soft bg-beige">
+              <img src="assets/images/project-shop.jpg" alt="Dashboard of the LANKA_STORE Grocery Mart inventory and billing app showing today's sales, stock value and low-stock alerts" width="1200" height="800" loading="lazy" class="h-full w-full object-cover transition-transform duration-700 ease-soft group-hover:scale-105" />
+              <span class="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy/25 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" aria-hidden="true"></span>
+              <span class="absolute left-3.5 top-3.5 z-10 inline-flex items-center gap-1.5 rounded-full border border-[#2F7D5A]/30 bg-white/95 px-3 py-[5px] text-[0.6rem] font-bold uppercase tracking-[0.13em] text-[#2A6B49] backdrop-blur-sm">
+                <span class="inline-block h-1.5 w-1.5 animate-pulse rounded-full bg-[#2A6B49]" aria-hidden="true"></span>
+                Completed
+              </span>
             </div>
-            <div class="project-body">
-              <h3 class="project-title">Responsive Website</h3>
-              <p class="project-desc">
-                A mobile-first website bringing together the HTML, CSS and
-                JavaScript skills I am developing through my IT degree.
+            <div class="flex flex-1 flex-col p-[22px]">
+              <h3 class="mb-2 text-[1.2rem]">LANKA_STORE — Shop Inventory &amp; Billing System</h3>
+              <p class="mb-[15px] flex-1 text-[0.87rem] leading-[1.65] text-muted">
+                A full counter-management web app for a grocery shop: sign in,
+                search products, build a bill, take payment, deduct stock
+                automatically, track low-stock alerts, review sales history and
+                generate reports. Built for my IT Project Management module.
               </p>
-              <p class="project-tech">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
+              <p class="flex flex-wrap gap-1.5">
+                <span class="inline-block rounded-full border border-line bg-white px-2.5 py-1 text-[0.71rem] font-medium text-ink">Node.js</span>
+                <span class="inline-block rounded-full border border-line bg-white px-2.5 py-1 text-[0.71rem] font-medium text-ink">JavaScript</span>
+                <span class="inline-block rounded-full border border-line bg-white px-2.5 py-1 text-[0.71rem] font-medium text-ink">HTML</span>
+                <span class="inline-block rounded-full border border-line bg-white px-2.5 py-1 text-[0.71rem] font-medium text-ink">CSS</span>
+                <span class="inline-block rounded-full border border-line bg-white px-2.5 py-1 text-[0.71rem] font-medium text-ink">JSON</span>
               </p>
-              <p class="project-status">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-                Case study coming soon
-              </p>
+              <a href="https://github.com/Hasnafathii/shop-inventory-billing" target="_blank" rel="noopener noreferrer" class="mt-4 flex items-center gap-1.5 border-t border-line-soft pt-3.5 text-[0.71rem] font-semibold tracking-[0.03em] text-muted-light transition-colors hover:text-accent-dark">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+                View source on GitHub
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
             </div>
           </article>
 
           <!-- Project 2 -->
-          <article class="project-card" data-reveal>
-            <div class="project-media">
-              <img src="assets/images/project-design.svg" alt="Illustration of an editorial design layout" width="1200" height="800" loading="lazy" />
-              <span class="project-badge project-badge--soon">In preparation</span>
+          <article class="tilt spotlight group flex flex-col overflow-hidden rounded-[22px] border border-line bg-card hover:border-accent/30 hover:bg-white hover:shadow-card" data-reveal>
+            <div class="relative aspect-[3/2] overflow-hidden border-b border-line-soft bg-beige">
+              <img src="assets/images/project-design.svg" alt="Illustration of an editorial design layout" width="1200" height="800" loading="lazy" class="h-full w-full object-cover transition-transform duration-700 ease-soft group-hover:scale-105" />
+              <span class="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy/25 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" aria-hidden="true"></span>
+              <span class="absolute left-3.5 top-3.5 z-10 rounded-full border border-accent/30 bg-white/95 px-3 py-[5px] text-[0.6rem] font-bold uppercase tracking-[0.13em] text-accent-dark backdrop-blur-sm">In preparation</span>
             </div>
-            <div class="project-body">
-              <h3 class="project-title">Graphic Design Showcase</h3>
-              <p class="project-desc">
+            <div class="flex flex-1 flex-col p-[22px]">
+              <h3 class="mb-2 text-[1.2rem]">Graphic Design Showcase</h3>
+              <p class="mb-[15px] flex-1 text-[0.87rem] leading-[1.65] text-muted">
                 A visual collection of layouts, typography and branding
                 exercises from my graphic design training.
               </p>
-              <p class="project-tech">
-                <span>Layout</span>
-                <span>Typography</span>
-                <span>Branding</span>
+              <p class="flex flex-wrap gap-1.5">
+                <span class="inline-block rounded-full border border-line bg-white px-2.5 py-1 text-[0.71rem] font-medium text-ink">Layout</span>
+                <span class="inline-block rounded-full border border-line bg-white px-2.5 py-1 text-[0.71rem] font-medium text-ink">Typography</span>
+                <span class="inline-block rounded-full border border-line bg-white px-2.5 py-1 text-[0.71rem] font-medium text-ink">Branding</span>
               </p>
-              <p class="project-status">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <p class="mt-4 flex items-center gap-1.5 border-t border-line-soft pt-3.5 text-[0.71rem] font-semibold tracking-[0.03em] text-muted-light">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 text-accent" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
                 Showcase coming soon
               </p>
             </div>
           </article>
 
           <!-- Project 3 -->
-          <article class="project-card" data-reveal>
-            <div class="project-media">
-              <img src="assets/images/project-forensics.svg" alt="Illustration of a digital fingerprint and magnifying glass" width="1200" height="800" loading="lazy" />
-              <span class="project-badge project-badge--soon">Planned</span>
+          <article class="tilt spotlight group flex flex-col overflow-hidden rounded-[22px] border border-line bg-card hover:border-accent/30 hover:bg-white hover:shadow-card" data-reveal>
+            <div class="relative aspect-[3/2] overflow-hidden border-b border-line-soft bg-beige">
+              <img src="assets/images/project-portfolio.svg" alt="Illustration of a personal portfolio webpage with a portrait and skill cards" width="1200" height="800" loading="lazy" class="h-full w-full object-cover transition-transform duration-700 ease-soft group-hover:scale-105" />
+              <span class="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy/25 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" aria-hidden="true"></span>
+              <span class="absolute left-3.5 top-3.5 z-10 inline-flex items-center gap-1.5 rounded-full border border-[#2F7D5A]/30 bg-white/95 px-3 py-[5px] text-[0.6rem] font-bold uppercase tracking-[0.13em] text-[#2A6B49] backdrop-blur-sm">
+                <span class="inline-block h-1.5 w-1.5 animate-pulse rounded-full bg-[#2A6B49]" aria-hidden="true"></span>
+                Live
+              </span>
             </div>
-            <div class="project-body">
-              <h3 class="project-title">Digital Forensics Study</h3>
-              <p class="project-desc">
-                An academic exploration of how digital evidence is collected,
-                preserved and analysed in modern investigations.
+            <div class="flex flex-1 flex-col p-[22px]">
+              <h3 class="mb-2 text-[1.2rem]">Personal Portfolio Website</h3>
+              <p class="mb-[15px] flex-1 text-[0.87rem] leading-[1.65] text-muted">
+                This responsive portfolio — built with Tailwind CSS and vanilla
+                JavaScript, with a small Node.js contact-form backend.
               </p>
-              <p class="project-tech">
-                <span>Research</span>
-                <span>Evidence Handling</span>
-                <span>Documentation</span>
+              <p class="flex flex-wrap gap-1.5">
+                <span class="inline-block rounded-full border border-line bg-white px-2.5 py-1 text-[0.71rem] font-medium text-ink">HTML</span>
+                <span class="inline-block rounded-full border border-line bg-white px-2.5 py-1 text-[0.71rem] font-medium text-ink">Tailwind CSS</span>
+                <span class="inline-block rounded-full border border-line bg-white px-2.5 py-1 text-[0.71rem] font-medium text-ink">JavaScript</span>
               </p>
-              <p class="project-status">
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-                Study notes coming soon
+              <p class="mt-4 flex items-center gap-1.5 border-t border-line-soft pt-3.5 text-[0.71rem] font-semibold tracking-[0.03em] text-muted-light">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="shrink-0 text-accent" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                You're viewing it — continuously improving
               </p>
             </div>
           </article>
@@ -584,69 +810,13 @@
     </section>
 
     <!-- =========================================================
-         5. WORK EXPERIENCE (vertical timeline)
-         ========================================================= -->
-    <section class="section section--cream" id="experience">
-      <div class="container">
-
-        <div class="section-head" data-reveal>
-          <p class="section-label">04 — Experience</p>
-          <h2 class="section-title">Where I've <em>worked</em></h2>
-          <p class="section-sub">
-            Two roles that taught me how to keep an office running calmly and accurately.
-          </p>
-        </div>
-
-        <ol class="timeline">
-
-          <li class="timeline-item" data-reveal>
-            <p class="timeline-date">December 2023 — Present</p>
-            <div class="timeline-card">
-              <h3>Secretary</h3>
-              <p class="timeline-company">
-                Loyal Global Travels (Pvt) Ltd
-                <span>· Pilimathalawa, Sri Lanka</span>
-              </p>
-              <ul class="timeline-list">
-                <li>Organized schedules and managed correspondence.</li>
-                <li>Coordinated meetings and events.</li>
-                <li>Maintained accurate records and files.</li>
-                <li>Facilitated communication between departments.</li>
-                <li>Handled confidential information.</li>
-              </ul>
-            </div>
-          </li>
-
-          <li class="timeline-item" data-reveal>
-            <p class="timeline-date">September 2023 — December 2023</p>
-            <div class="timeline-card">
-              <h3>Account Assistant</h3>
-              <p class="timeline-company">
-                Star Home Solution
-                <span>· Mawanella, Sri Lanka</span>
-              </p>
-              <ul class="timeline-list">
-                <li>Processed invoices and payment requests.</li>
-                <li>Reconciled account statements.</li>
-                <li>Coordinated billing activities.</li>
-                <li>Maintained financial documents.</li>
-                <li>Generated routine financial reports.</li>
-                <li>Monitored expense entries.</li>
-              </ul>
-            </div>
-          </li>
-
-        </ol>
-      </div>
-    </section>
-
-    <!-- =========================================================
          6. EDUCATION
          ========================================================= -->
-    <section class="section section--white" id="education">
-      <div class="container">
+    <section class="relative overflow-hidden bg-cream py-[100px] max-[760px]:py-[76px]" id="education">
+      <div class="pointer-events-none absolute -left-24 bottom-10 h-80 w-80 animate-blob rounded-full bg-[radial-gradient(circle,rgb(239_230_216/0.9),transparent_70%)]" aria-hidden="true"></div>
+      <div class="wrap relative">
 
-        <div class="section-head" data-reveal>
+        <div class="mx-auto mb-[58px] max-w-[660px] text-center max-[760px]:mb-[42px]" data-reveal>
           <p class="section-label">05 — Education</p>
           <h2 class="section-title">Where I've <em>studied</em></h2>
           <p class="section-sub">
@@ -654,36 +824,36 @@
           </p>
         </div>
 
-        <div class="education-grid">
+        <div class="stagger grid grid-cols-3 gap-5 max-[1024px]:grid-cols-2 max-[760px]:grid-cols-1">
 
-          <article class="edu-card" data-reveal>
-            <div class="edu-top">
-              <span class="edu-index" aria-hidden="true">01</span>
-              <span class="edu-status edu-status--ongoing">Ongoing</span>
+          <article class="group flex flex-col rounded-[22px] border border-line bg-white p-[26px] shadow-soft transition-all duration-300 ease-soft hover:-translate-y-1.5 hover:border-accent/30 hover:shadow-card" data-reveal>
+            <div class="mb-[18px] flex items-start justify-between gap-2.5">
+              <span class="bg-gradient-to-br from-accent/80 to-navy/20 bg-clip-text font-serif text-[1.8rem] leading-none text-transparent" aria-hidden="true">01</span>
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-[#E7F1EA] px-2.5 py-1 text-[0.6rem] font-bold uppercase tracking-[0.08em] whitespace-nowrap text-[#2A6B49] before:h-1.5 before:w-1.5 before:animate-pulse before:rounded-full before:bg-current before:content-['']">Ongoing</span>
             </div>
-            <h3 class="edu-degree">Bachelor of Applied Information Technology</h3>
-            <p class="edu-school">SLTC Research University</p>
-            <p class="edu-dates">January 2024 — Present</p>
+            <h3 class="mb-2 text-[1.12rem] leading-[1.35]">Bachelor of Applied Information Technology</h3>
+            <p class="text-[0.89rem] font-semibold text-ink">SLTC Research University</p>
+            <p class="mt-auto pt-3.5 text-[0.7rem] font-semibold uppercase tracking-[0.08em] text-muted-light">January 2024 — Present</p>
           </article>
 
-          <article class="edu-card" data-reveal>
-            <div class="edu-top">
-              <span class="edu-index" aria-hidden="true">02</span>
-              <span class="edu-status edu-status--done">Completed</span>
+          <article class="group flex flex-col rounded-[22px] border border-line bg-white p-[26px] shadow-soft transition-all duration-300 ease-soft hover:-translate-y-1.5 hover:border-accent/30 hover:shadow-card" data-reveal>
+            <div class="mb-[18px] flex items-start justify-between gap-2.5">
+              <span class="bg-gradient-to-br from-accent/80 to-navy/20 bg-clip-text font-serif text-[1.8rem] leading-none text-transparent" aria-hidden="true">02</span>
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-[#F1E8DA] px-2.5 py-1 text-[0.6rem] font-bold uppercase tracking-[0.08em] whitespace-nowrap text-[#7A6A56] before:h-1.5 before:w-1.5 before:rounded-full before:bg-current before:content-['']">Completed</span>
             </div>
-            <h3 class="edu-degree">Certificate in English</h3>
-            <p class="edu-school">ICST University Park</p>
-            <p class="edu-dates">May 2025 — November 2025</p>
+            <h3 class="mb-2 text-[1.12rem] leading-[1.35]">Certificate in English</h3>
+            <p class="text-[0.89rem] font-semibold text-ink">ICST University Park</p>
+            <p class="mt-auto pt-3.5 text-[0.7rem] font-semibold uppercase tracking-[0.08em] text-muted-light">May 2025 — November 2025</p>
           </article>
 
-          <article class="edu-card" data-reveal>
-            <div class="edu-top">
-              <span class="edu-index" aria-hidden="true">03</span>
-              <span class="edu-status edu-status--done">Completed</span>
+          <article class="group flex flex-col rounded-[22px] border border-line bg-white p-[26px] shadow-soft transition-all duration-300 ease-soft hover:-translate-y-1.5 hover:border-accent/30 hover:shadow-card" data-reveal>
+            <div class="mb-[18px] flex items-start justify-between gap-2.5">
+              <span class="bg-gradient-to-br from-accent/80 to-navy/20 bg-clip-text font-serif text-[1.8rem] leading-none text-transparent" aria-hidden="true">03</span>
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-[#F1E8DA] px-2.5 py-1 text-[0.6rem] font-bold uppercase tracking-[0.08em] whitespace-nowrap text-[#7A6A56] before:h-1.5 before:w-1.5 before:rounded-full before:bg-current before:content-['']">Completed</span>
             </div>
-            <h3 class="edu-degree">Certificate in Graphic Design and Web Development</h3>
-            <p class="edu-school">Kingspan College Mawanella</p>
-            <p class="edu-dates">March 2023 — September 2023</p>
+            <h3 class="mb-2 text-[1.12rem] leading-[1.35]">Certificate in Graphic Design and Web Development</h3>
+            <p class="text-[0.89rem] font-semibold text-ink">Kingspan College Mawanella</p>
+            <p class="mt-auto pt-3.5 text-[0.7rem] font-semibold uppercase tracking-[0.08em] text-muted-light">March 2023 — September 2023</p>
           </article>
 
         </div>
@@ -692,134 +862,133 @@
 
     <!-- =========================================================
          7. CONTACT
-         Real email, phone and LinkedIn are used below. Update them
-         here if any detail changes. A GitHub row is commented out
-         further down — uncomment it when you have a profile to add.
+         Real email, phone, LinkedIn and GitHub are used below.
+         Update them here if any detail changes.
          ========================================================= -->
-    <section class="section section--navy" id="contact">
-      <div class="contact-glow" aria-hidden="true"></div>
-      <div class="container">
+    <section class="on-dark relative overflow-hidden bg-navy py-[100px] text-on-navy max-[760px]:py-[76px]" id="contact">
+      <div class="contact-glow pointer-events-none absolute -right-[120px] -top-[160px] h-[540px] w-[540px] animate-blob rounded-full bg-[radial-gradient(circle,rgb(228_184_150/0.16),transparent_68%)]" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute -bottom-[180px] -left-[140px] h-[460px] w-[460px] animate-blob rounded-full bg-[radial-gradient(circle,rgb(228_184_150/0.1),transparent_68%)] [animation-delay:-8s]" aria-hidden="true"></div>
+      <div class="wrap relative">
 
-        <div class="section-head" data-reveal>
+        <div class="mx-auto mb-[58px] max-w-[660px] text-center max-[760px]:mb-[42px]" data-reveal>
           <p class="section-label">06 — Contact</p>
           <h2 class="section-title">Let's work <em>together</em></h2>
           <p class="section-sub">
-            I'd love to hear about internships, junior roles or a project idea.
+            I'd love to hear about IT internship opportunities, freelance projects
+            and opportunities to learn and contribute.
           </p>
         </div>
 
-        <div class="contact-grid">
+        <div class="relative grid grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] items-start gap-12 max-[1024px]:grid-cols-1 max-[1024px]:gap-9">
 
           <!-- Contact details -->
-          <div class="contact-info" data-reveal>
-            <p class="contact-lead">
-              I'm open to internships and junior roles in IT and administration.
-              Send a message using the form, or reach me directly using the
-              details below.
+          <div data-reveal="left">
+            <p class="mb-[18px] max-w-[42ch] text-[0.96rem] text-on-navy/70">
+              I am actively seeking an IT internship opportunity where I can gain
+              practical industry experience, collaborate with professionals and
+              contribute to meaningful projects. Send a message using the form, or
+              reach me directly using the details below.
             </p>
 
-            <p class="contact-availability">
-              <span class="status-dot" aria-hidden="true"></span>
+            <p class="mb-3.5 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-[0.73rem] font-medium text-on-navy/80">
+              <span class="inline-block h-[7px] w-[7px] animate-pulse-dot rounded-full bg-[#2F7D5A]" aria-hidden="true"></span>
               Available for opportunities
             </p>
 
-            <ul class="contact-list">
-              <li>
-                <span class="contact-icon" aria-hidden="true">
+            <ul>
+              <li class="group flex items-center gap-[13px] border-b border-white/10 py-3 last:border-b-0">
+                <span class="grid h-10 w-10 shrink-0 place-items-center rounded-[11px] border border-white/15 bg-white/[0.06] text-accent-light transition-all duration-300 group-hover:-rotate-6 group-hover:scale-110 group-hover:border-accent-light/40" aria-hidden="true">
                   <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 7 9 6 9-6"/></svg>
                 </span>
                 <div>
-                  <small>Email</small>
-                  <a href="mailto:hasnafathii2398@gmail.com">hasnafathii2398@gmail.com</a>
+                  <small class="mb-px block text-[0.6rem] font-semibold uppercase tracking-[0.13em] text-on-navy/45">Email</small>
+                  <a href="mailto:hasnafathii2398@gmail.com" class="text-[0.9rem] text-on-navy [overflow-wrap:anywhere] transition-colors hover:text-accent-light">hasnafathii2398@gmail.com</a>
                 </div>
               </li>
 
-              <li>
-                <span class="contact-icon" aria-hidden="true">
+              <li class="group flex items-center gap-[13px] border-b border-white/10 py-3 last:border-b-0">
+                <span class="grid h-10 w-10 shrink-0 place-items-center rounded-[11px] border border-white/15 bg-white/[0.06] text-accent-light transition-all duration-300 group-hover:-rotate-6 group-hover:scale-110 group-hover:border-accent-light/40" aria-hidden="true">
                   <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.8.6a2 2 0 0 1 1.7 2Z"/></svg>
                 </span>
                 <div>
-                  <small>Phone</small>
-                  <a href="tel:+94723256135">+94 72 325 6135</a>
+                  <small class="mb-px block text-[0.6rem] font-semibold uppercase tracking-[0.13em] text-on-navy/45">Phone</small>
+                  <a href="tel:+94723256135" class="text-[0.9rem] text-on-navy [overflow-wrap:anywhere] transition-colors hover:text-accent-light">+94 72 325 6135</a>
                 </div>
               </li>
 
-              <li>
-                <span class="contact-icon" aria-hidden="true">
+              <li class="group flex items-center gap-[13px] border-b border-white/10 py-3 last:border-b-0">
+                <span class="grid h-10 w-10 shrink-0 place-items-center rounded-[11px] border border-white/15 bg-white/[0.06] text-accent-light transition-all duration-300 group-hover:-rotate-6 group-hover:scale-110 group-hover:border-accent-light/40" aria-hidden="true">
                   <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12S3 16 3 10a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
                 </span>
                 <div>
-                  <small>Location</small>
-                  <span class="contact-value">Hemmathagama, Sri Lanka</span>
+                  <small class="mb-px block text-[0.6rem] font-semibold uppercase tracking-[0.13em] text-on-navy/45">Location</small>
+                  <span class="text-[0.9rem] text-on-navy">Hemmathagama, Sri Lanka</span>
                 </div>
               </li>
 
-              <li>
-                <span class="contact-icon" aria-hidden="true">
+              <li class="group flex items-center gap-[13px] border-b border-white/10 py-3 last:border-b-0">
+                <span class="grid h-10 w-10 shrink-0 place-items-center rounded-[11px] border border-white/15 bg-white/[0.06] text-accent-light transition-all duration-300 group-hover:-rotate-6 group-hover:scale-110 group-hover:border-accent-light/40" aria-hidden="true">
                   <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.1c.5-.9 1.8-1.9 3.6-1.9 3.9 0 4.6 2.5 4.6 5.8V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21h-4V9Z"/></svg>
                 </span>
                 <div>
-                  <small>LinkedIn</small>
-                  <a href="https://www.linkedin.com/in/fathima-hasna-3212b3332" target="_blank" rel="noopener noreferrer">linkedin.com/in/fathima-hasna-3212b3332</a>
+                  <small class="mb-px block text-[0.6rem] font-semibold uppercase tracking-[0.13em] text-on-navy/45">LinkedIn</small>
+                  <a href="https://www.linkedin.com/in/fathima-hasna-3212b3332" target="_blank" rel="noopener noreferrer" class="text-[0.9rem] text-on-navy [overflow-wrap:anywhere] transition-colors hover:text-accent-light">linkedin.com/in/fathima-hasna-3212b3332</a>
                 </div>
               </li>
 
-              <!-- GitHub — add your profile link here when you have one,
-                   then remove this comment wrapper.
-              <li>
-                <span class="contact-icon" aria-hidden="true">
+              <li class="group flex items-center gap-[13px] border-b border-white/10 py-3 last:border-b-0">
+                <span class="grid h-10 w-10 shrink-0 place-items-center rounded-[11px] border border-white/15 bg-white/[0.06] text-accent-light transition-all duration-300 group-hover:-rotate-6 group-hover:scale-110 group-hover:border-accent-light/40" aria-hidden="true">
                   <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
                 </span>
                 <div>
-                  <small>GitHub</small>
-                  <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">github.com/your-username</a>
+                  <small class="mb-px block text-[0.6rem] font-semibold uppercase tracking-[0.13em] text-on-navy/45">GitHub</small>
+                  <a href="https://github.com/Hasnafathii" target="_blank" rel="noopener noreferrer" class="text-[0.9rem] text-on-navy [overflow-wrap:anywhere] transition-colors hover:text-accent-light">github.com/Hasnafathii</a>
                 </div>
               </li>
-              -->
             </ul>
           </div>
 
           <!-- Contact form -->
-          <form class="contact-form" id="contactForm" data-reveal novalidate>
+          <form class="rounded-[26px] border border-white/15 bg-white/[0.045] p-7 backdrop-blur-sm transition-colors duration-300 focus-within:border-white/25 max-[760px]:p-[22px]" id="contactForm" data-reveal="right" novalidate>
             <!-- Spam trap: hidden from visitors, filled in by bots. -->
-            <div class="hp-field" aria-hidden="true">
+            <div class="absolute -left-[9999px] h-px w-px overflow-hidden" aria-hidden="true">
               <label for="website">Website</label>
               <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
             </div>
 
-            <div class="form-row">
-              <div class="field">
-                <label for="name">Full Name</label>
-                <input type="text" id="name" name="name" placeholder="Your full name" autocomplete="name" maxlength="80" required />
-                <span class="error-msg" id="nameError"></span>
+            <div class="grid grid-cols-2 gap-3.5 max-[760px]:grid-cols-1 max-[760px]:gap-0">
+              <div class="field mb-3.5 flex flex-col">
+                <label for="name" class="mb-1.5 text-[0.74rem] font-semibold text-on-navy/60">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" autocomplete="name" maxlength="80" required class="w-full rounded-[11px] border border-white/15 bg-white/[0.06] px-3.5 py-[11px] text-[0.92rem] text-on-navy transition-all duration-200 focus:border-accent-light focus:bg-white/[0.08] focus:shadow-[0_0_0_4px_rgb(228_184_150/0.14)] focus:outline-none" />
+                <span class="error-msg mt-1 min-h-3.5 text-[0.69rem] text-[#F3A9A9]" id="nameError"></span>
               </div>
 
-              <div class="field">
-                <label for="email">Email Address</label>
-                <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" maxlength="254" required />
-                <span class="error-msg" id="emailError"></span>
+              <div class="field mb-3.5 flex flex-col">
+                <label for="email" class="mb-1.5 text-[0.74rem] font-semibold text-on-navy/60">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" maxlength="254" required class="w-full rounded-[11px] border border-white/15 bg-white/[0.06] px-3.5 py-[11px] text-[0.92rem] text-on-navy transition-all duration-200 focus:border-accent-light focus:bg-white/[0.08] focus:shadow-[0_0_0_4px_rgb(228_184_150/0.14)] focus:outline-none" />
+                <span class="error-msg mt-1 min-h-3.5 text-[0.69rem] text-[#F3A9A9]" id="emailError"></span>
               </div>
             </div>
 
-            <div class="field">
-              <label for="subject">Subject</label>
-              <input type="text" id="subject" name="subject" placeholder="Internship, junior role or project" maxlength="120" required />
-              <span class="error-msg" id="subjectError"></span>
+            <div class="field mb-3.5 flex flex-col">
+              <label for="subject" class="mb-1.5 text-[0.74rem] font-semibold text-on-navy/60">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Administrative role, office support or collaboration" maxlength="120" required class="w-full rounded-[11px] border border-white/15 bg-white/[0.06] px-3.5 py-[11px] text-[0.92rem] text-on-navy transition-all duration-200 focus:border-accent-light focus:bg-white/[0.08] focus:shadow-[0_0_0_4px_rgb(228_184_150/0.14)] focus:outline-none" />
+              <span class="error-msg mt-1 min-h-3.5 text-[0.69rem] text-[#F3A9A9]" id="subjectError"></span>
             </div>
 
-            <div class="field">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" rows="5" placeholder="Tell me a little about the role or project..." maxlength="3000" required></textarea>
-              <span class="error-msg" id="messageError"></span>
+            <div class="field mb-3.5 flex flex-col">
+              <label for="message" class="mb-1.5 text-[0.74rem] font-semibold text-on-navy/60">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me a little about the role or project..." maxlength="3000" required class="w-full resize-y rounded-[11px] border border-white/15 bg-white/[0.06] px-3.5 py-[11px] text-[0.92rem] text-on-navy transition-all duration-200 focus:border-accent-light focus:bg-white/[0.08] focus:shadow-[0_0_0_4px_rgb(228_184_150/0.14)] focus:outline-none"></textarea>
+              <span class="error-msg mt-1 min-h-3.5 text-[0.69rem] text-[#F3A9A9]" id="messageError"></span>
             </div>
 
-            <button type="submit" class="btn btn--light btn--block" id="submitBtn">
+            <button type="submit" class="btn btn-light btn-block" id="submitBtn">
               <span class="btn-label">Send Message</span>
               <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7Z"/></svg>
             </button>
 
-            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-            <p class="form-note">Your details are only used to reply to your message.</p>
+            <p class="form-status mt-3 min-h-5 text-center text-[0.84rem] font-medium text-[#A8D8BE]" id="formStatus" role="status" aria-live="polite"></p>
+            <p class="mt-2 text-center text-[0.7rem] text-on-navy/40">Your details are only used to reply to your message.</p>
           </form>
 
         </div>
@@ -831,41 +1000,47 @@
   <!-- =========================================================
        FOOTER
        ========================================================= -->
-  <footer class="site-footer">
-    <div class="container">
+  <footer class="bg-navy-deep pb-[26px] pt-0 text-on-navy/65">
+    <div class="mb-10 h-px w-full bg-gradient-to-r from-transparent via-accent/60 to-transparent" aria-hidden="true"></div>
+    <div class="wrap">
 
-      <div class="footer-top">
-        <div class="footer-brand">
-          <a href="#home" class="brand brand--footer" aria-label="Fathima Hasna — back to top">
-            <span class="brand-mark" aria-hidden="true">FH</span>
-            <span class="brand-name">Fathima Hasna</span>
+      <div class="flex flex-wrap items-center justify-between gap-[26px] max-[760px]:flex-col max-[760px]:items-start">
+        <div>
+          <a href="#home" class="group inline-flex items-center gap-3" aria-label="Fathima Hasna — back to top">
+            <span class="grid h-10 w-10 place-items-center rounded-xl bg-on-navy font-serif text-[0.95rem] font-semibold tracking-wide text-navy transition-transform duration-300 group-hover:-rotate-6 max-[520px]:h-9 max-[520px]:w-9" aria-hidden="true">FH</span>
+            <span class="font-serif text-[1.06rem] font-semibold tracking-tight text-on-navy max-[520px]:text-[0.98rem]">Fathima Hasna</span>
           </a>
-          <p class="footer-tag">IT Undergraduate · Administrative Professional</p>
+          <p class="mt-[5px] text-[0.78rem] text-on-navy/[0.48]">IT Undergraduate · Aspiring IT Professional</p>
         </div>
 
-        <ul class="socials" aria-label="Contact links">
+        <ul class="flex gap-2" aria-label="Contact links">
           <li>
-            <a href="https://www.linkedin.com/in/fathima-hasna-3212b3332" class="social" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.linkedin.com/in/fathima-hasna-3212b3332" class="grid h-10 w-10 place-items-center rounded-[10px] border border-white/15 text-on-navy transition-all duration-300 hover:-translate-y-[3px] hover:border-on-navy hover:bg-on-navy hover:text-navy" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.1c.5-.9 1.8-1.9 3.6-1.9 3.9 0 4.6 2.5 4.6 5.8V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.2 1.4-2.2 2.9V21h-4V9Z"/></svg>
             </a>
           </li>
           <li>
-            <a href="mailto:hasnafathii2398@gmail.com" class="social" aria-label="Email">
+            <a href="https://github.com/Hasnafathii" class="grid h-10 w-10 place-items-center rounded-[10px] border border-white/15 text-on-navy transition-all duration-300 hover:-translate-y-[3px] hover:border-on-navy hover:bg-on-navy hover:text-navy" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:hasnafathii2398@gmail.com" class="grid h-10 w-10 place-items-center rounded-[10px] border border-white/15 text-on-navy transition-all duration-300 hover:-translate-y-[3px] hover:border-on-navy hover:bg-on-navy hover:text-navy" aria-label="Email">
               <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 7 9 6 9-6"/></svg>
             </a>
           </li>
           <li>
-            <a href="tel:+94723256135" class="social" aria-label="Phone">
+            <a href="tel:+94723256135" class="grid h-10 w-10 place-items-center rounded-[10px] border border-white/15 text-on-navy transition-all duration-300 hover:-translate-y-[3px] hover:border-on-navy hover:bg-on-navy hover:text-navy" aria-label="Phone">
               <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.8.6a2 2 0 0 1 1.7 2Z"/></svg>
             </a>
           </li>
         </ul>
       </div>
 
-      <div class="footer-divider" aria-hidden="true"></div>
+      <div class="mb-[18px] mt-[26px] h-px bg-white/10" aria-hidden="true"></div>
 
-      <div class="footer-bottom">
-        <p>Designed &amp; Developed by <strong>Fathima Hasna</strong></p>
+      <div class="flex flex-wrap justify-between gap-x-6 gap-y-3 pr-[58px] text-[0.77rem] text-on-navy/50 max-[760px]:flex-col max-[760px]:gap-1.5">
+        <p>Designed &amp; Developed by <strong class="font-semibold text-on-navy">Fathima Hasna</strong></p>
         <p>© <span id="year">2026</span> All Rights Reserved.</p>
       </div>
 
@@ -873,7 +1048,7 @@
   </footer>
 
   <!-- Back to top -->
-  <button class="to-top" id="toTop" type="button" aria-label="Back to top">
+  <button class="to-top fixed bottom-[22px] right-[22px] z-[90] grid h-11 w-11 place-items-center rounded-xl bg-navy text-on-navy shadow-[0_16px_30px_-14px_rgb(21_35_59/0.75)] hover:bg-navy-soft max-[520px]:bottom-3.5 max-[520px]:right-3.5 max-[520px]:h-10 max-[520px]:w-10" id="toTop" type="button" aria-label="Back to top">
     <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
   </button>
 

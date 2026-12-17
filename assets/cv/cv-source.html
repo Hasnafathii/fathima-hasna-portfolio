@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Fathima Hasna — CV</title>
+<style>
+  @page { size: A4; margin: 8mm 12mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    font-family: "Times New Roman", Georgia, serif;
+    font-size: 9pt;
+    line-height: 1.25;
+    color: #000;
+    background: #fff;
+  }
+  .cv { max-width: 186mm; margin: 0 auto; padding: 4mm 0; }
+  @media screen {
+    body { background: #e9e9e9; padding: 20px; }
+    .cv { background: #fff; padding: 14mm 16mm; box-shadow: 0 4px 24px rgba(0,0,0,.18); max-width: 210mm; }
+  }
+  header { text-align: center; margin-bottom: 8px; }
+  h1 { font-size: 24pt; font-weight: 700; letter-spacing: 0.2px; line-height: 1.15; }
+  .contact { margin-top: 4px; font-size: 8.8pt; font-weight: 700; }
+  .rule { border: 0; border-top: 1.3px solid #000; margin: 8px 0 0; }
+  .row { display: grid; grid-template-columns: 150px 1fr; gap: 0 10px; padding: 6px 0 7px; }
+  .row + .row { border-top: 1.3px solid #000; }
+  .label {
+    font-size: 9pt; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.3px; line-height: 1.35;
+  }
+  .summary p + p { margin-top: 4px; }
+  .summary p { text-align: left; }
+
+  .entries { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+  .entry { display: grid; grid-template-columns: 116px 1fr 128px; gap: 0 10px; align-items: start; }
+  .entry .when { font-weight: 400; white-space: nowrap; }
+  .entry .what { min-width: 0; }
+  .entry .what strong { font-weight: 700; }
+  .entry .where { text-align: right; font-size: 8.6pt; line-height: 1.28; }
+  .bullets { list-style: disc; margin: 2px 0 0 14px; padding: 0; }
+  .bullets li { margin-bottom: 1px; padding-left: 1px; }
+
+  .skills { display: grid; grid-template-columns: 1fr 1fr; column-gap: 24px; row-gap: 3px; font-weight: 700; }
+  .edu .entry .what strong { display: block; }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .cv { max-width: none; padding: 0; box-shadow: none; margin: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="cv">
+  <header>
+    <h1>Fathima Hasna</h1>
+    <p class="contact">C38/A, Wadiyathanna, Hemmathagama, 71530 Hemmathagama, LK +94 723256135, hasnafathii2398@gmail.com</p>
+    <hr class="rule" />
+  </header>
+
+  <section class="row">
+    <h2 class="label">Professional<br />Summary</h2>
+    <div class="summary">
+      <p>Enthusiastic Bachelor of Applied Information Technology undergraduate at SLTC Research University with a strong passion for technology and innovation. Experienced administrative professional with hands-on experience as a secretary and account assistant, currently working independently as a freelancer. Explores Software Engineering, Web Development, UI/UX Design, Network Engineering and Data Analytics, with practical experience in programming languages, development tools and database technologies through academic and personal projects. Skilled in Python, Java, JavaScript, Node.js, HTML, CSS, Git, GitHub, Figma and database management, with strong organisational, communication and problem-solving abilities. Actively seeking an IT internship opportunity to gain practical industry experience, collaborate with professionals, contribute to meaningful projects and grow as an IT professional.</p>
+    </div>
+  </section>
+
+  <section class="row">
+    <h2 class="label">Work<br />Experience</h2>
+    <div class="entries">
+      <div class="entry">
+        <div class="when">2026 — Present</div>
+        <div class="what">
+          <strong>Freelancer (Self-employed)</strong>
+          <ul class="bullets">
+            <li>Providing independent freelance support to clients.</li>
+            <li>Managing projects, deadlines and client communication.</li>
+          </ul>
+        </div>
+        <div class="where">Hemmathagama,<br />Sri Lanka</div>
+      </div>
+
+      <div class="entry">
+        <div class="when">Dec 2023 — May 2026</div>
+        <div class="what">
+          <strong>Secretary, Loyal Global Travels (Pvt) Ltd</strong>
+          <ul class="bullets">
+            <li>Organized schedules and managed correspondence to ensure efficient office operations and prompt communication flow.</li>
+            <li>Coordinated meetings and events to optimize time management and enhance organizational productivity.</li>
+            <li>Maintained accurate records and files to support data accessibility and improve document retrieval efficiency.</li>
+            <li>Facilitated communication between departments, promoting collaboration and streamlining information exchange.</li>
+            <li>Handled confidential information with discretion, ensuring compliance with company policies and safeguarding data privacy.</li>
+          </ul>
+        </div>
+        <div class="where">525/B, Colombo Road,<br />Pilimathalawa</div>
+      </div>
+
+      <div class="entry">
+        <div class="when">Sep 2023 — Dec 2023</div>
+        <div class="what">
+          <strong>Account Assistant, Star Home Solution</strong>
+          <ul class="bullets">
+            <li>Processed invoices and payment requests to ensure accurate financial records and timely vendor settlements.</li>
+            <li>Reconciled account statements to maintain data integrity and support smooth audit procedures.</li>
+            <li>Coordinated with internal teams to resolve billing discrepancies, improving overall invoice accuracy and customer satisfaction.</li>
+            <li>Maintained organized filing systems to facilitate quick retrieval of financial documents and enhance operational efficiency.</li>
+            <li>Generated routine financial reports that provided clear insights for management decision-making.</li>
+            <li>Monitored expense entries to ensure compliance with company policies and prevent unauthorized transactions.</li>
+          </ul>
+        </div>
+        <div class="where">48, Hassan Mawatha,<br />Mawanella</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="row edu">
+    <h2 class="label">Education</h2>
+    <div class="entries">
+      <div class="entry">
+        <div class="when">Jan 2024 - Present</div>
+        <div class="what"><strong>Bachelor of Applied Information Technology, SLTC Research University</strong></div>
+        <div class="where">Ingiriya Road,<br />Padukka</div>
+      </div>
+      <div class="entry">
+        <div class="when">Mar 2023 - Sep 2023</div>
+        <div class="what"><strong>Certificate in Graphic Design and Web Development, Kingspan College Mawanella</strong></div>
+        <div class="where">Kandy Colombo Road,<br />Mawanella 71500</div>
+      </div>
+      <div class="entry">
+        <div class="when">May 2025 - Nov 2025</div>
+        <div class="what"><strong>Certificate in English, ICST University Park</strong></div>
+        <div class="where">Punanai, Sri Lanka</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="row">
+    <h2 class="label">Technical<br />Skills</h2>
+    <div class="skills">
+      <span>Python, Java, JavaScript</span>
+      <span>Node.js, HTML, CSS</span>
+      <span>Git and GitHub, Figma</span>
+      <span>Database Management</span>
+    </div>
+  </section>
+
+  <section class="row">
+    <h2 class="label">Professional<br />Skills</h2>
+    <div class="skills">
+      <span>Organization</span>
+      <span>Multitasking</span>
+      <span>Document management</span>
+      <span>Office software</span>
+      <span>Decision making</span>
+      <span>Event coordination</span>
+    </div>
+  </section>
+</div>
+</body>
+</html>

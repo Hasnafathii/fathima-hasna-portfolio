@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Illustration of a personal portfolio webpage with a portrait and skill cards">
+  <rect width="1200" height="800" fill="#EFE6D8"/>
+
+  <circle cx="1080" cy="150" r="250" fill="#E7D9C6"/>
+  <circle cx="1080" cy="150" r="170" fill="none" stroke="#D8C7B0" stroke-width="1.5"/>
+  <circle cx="110" cy="690" r="150" fill="#F5EDE1"/>
+
+  <!-- Browser window -->
+  <rect x="130" y="145" width="940" height="520" rx="28" fill="#DCCEB9"/>
+  <rect x="110" y="120" width="940" height="520" rx="28" fill="#FBF7F1" stroke="#DCCEB9" stroke-width="2"/>
+
+  <!-- Browser bar -->
+  <path d="M110 178 H1050" stroke="#E5D8C5" stroke-width="2"/>
+  <circle cx="146" cy="150" r="6" fill="#9C5C3C"/>
+  <circle cx="168" cy="150" r="6" fill="#DCCEB9"/>
+  <circle cx="190" cy="150" r="6" fill="#DCCEB9"/>
+  <rect x="250" y="140" width="360" height="20" rx="10" fill="#EFE6D8"/>
+  <rect x="270" y="147" width="170" height="6" rx="3" fill="#C9B79E"/>
+  <rect x="930" y="140" width="34" height="20" rx="10" fill="#EFE6D8"/>
+  <rect x="972" y="140" width="34" height="20" rx="10" fill="#E2D4C0"/>
+
+  <!-- Nav / brand -->
+  <rect x="152" y="206" width="34" height="34" rx="10" fill="#15233B"/>
+  <rect x="162" y="219" width="14" height="7" rx="2" fill="#F5EFE5"/>
+  <rect x="198" y="218" width="94" height="10" rx="5" fill="#15233B"/>
+  <rect x="640" y="219" width="42" height="8" rx="4" fill="#E2D4C0"/>
+  <rect x="696" y="219" width="42" height="8" rx="4" fill="#E2D4C0"/>
+  <rect x="752" y="219" width="42" height="8" rx="4" fill="#E2D4C0"/>
+  <rect x="808" y="219" width="42" height="8" rx="4" fill="#E2D4C0"/>
+  <rect x="864" y="219" width="42" height="8" rx="4" fill="#E2D4C0"/>
+  <rect x="920" y="212" width="86" height="24" rx="12" fill="#EFE6D8"/>
+
+  <!-- Hero copy -->
+  <rect x="152" y="304" width="120" height="9" rx="4.5" fill="#9C5C3C"/>
+  <rect x="152" y="336" width="330" height="34" rx="10" fill="#15233B"/>
+  <rect x="152" y="382" width="230" height="34" rx="10" fill="#15233B"/>
+  <rect x="152" y="442" width="260" height="9" rx="4.5" fill="#C9B79E"/>
+  <rect x="152" y="462" width="220" height="9" rx="4.5" fill="#DCCEB9"/>
+  <rect x="152" y="482" width="240" height="9" rx="4.5" fill="#DCCEB9"/>
+
+  <rect x="152" y="530" width="150" height="46" rx="23" fill="#15233B"/>
+  <rect x="180" y="549" width="94" height="8" rx="4" fill="#F5EFE5"/>
+  <rect x="326" y="530" width="140" height="46" rx="23" fill="none" stroke="#C9B79E" stroke-width="2"/>
+  <rect x="352" y="549" width="88" height="8" rx="4" fill="#C9B79E"/>
+
+  <!-- Portrait -->
+  <rect x="628" y="296" width="268" height="300" rx="134" fill="#EFE6D8" stroke="#DCCEB9" stroke-width="2"/>
+  <circle cx="762" cy="404" r="60" fill="#E4B896"/>
+  <path d="M702 430c0-64 26-96 60-96s60 32 60 96c0 18-14 32-32 32h-56c-18 0-32-14-32-32Z" fill="#9C5C3C" opacity="0.9"/>
+  <circle cx="762" cy="430" r="36" fill="#F2D3BC"/>
+  <path d="M690 596c8-78 40-118 72-118s64 40 72 118Z" fill="#22334F"/>
+  <path d="M726 470c0 44 14 76 36 76s36-32 36-76c-10 14-24 22-36 22s-26-8-36-22Z" fill="#9C5C3C" opacity="0.9"/>
+
+  <!-- Floating skill card -->
+  <rect x="566" y="548" width="330" height="88" rx="16" fill="#FFFFFF" stroke="#E5D8C5" stroke-width="2"/>
+  <rect x="588" y="568" width="96" height="8" rx="4" fill="#9C5C3C"/>
+  <rect x="588" y="590" width="70" height="18" rx="9" fill="#FBF7F1" stroke="#EFE6D8" stroke-width="1.5"/>
+  <rect x="666" y="590" width="70" height="18" rx="9" fill="#FBF7F1" stroke="#EFE6D8" stroke-width="1.5"/>
+  <rect x="744" y="590" width="70" height="18" rx="9" fill="#FBF7F1" stroke="#EFE6D8" stroke-width="1.5"/>
+  <rect x="822" y="590" width="52" height="18" rx="9" fill="#FBF7F1" stroke="#EFE6D8" stroke-width="1.5"/>
+  <rect x="588" y="614" width="70" height="12" rx="6" fill="#F2E3D8"/>
+
+  <!-- Decorative dots -->
+  <circle cx="1092" cy="676" r="6" fill="#9C5C3C"/>
+  <circle cx="1114" cy="676" r="2.5" fill="#C08562"/>
+  <circle cx="86" cy="170" r="5" fill="#9C5C3C"/>
+  <circle cx="64" cy="170" r="2.5" fill="#C08562"/>
+</svg>

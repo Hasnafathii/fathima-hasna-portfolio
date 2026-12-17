@@ -9,10 +9,14 @@
    03. Mobile menu
    04. Active navigation link
    05. Scroll reveal animations
-   06. Contact form (validation + backend request)
-   07. Back to top
-   08. Footer year
-   09. Start everything
+   06. Hero role rotator
+   07. Animated counters
+   08. Timeline progress
+   09. Card tilt + spotlight
+   10. Contact form (validation + backend request)
+   11. Back to top
+   12. Footer year
+   13. Start everything
    ========================================================= */
 
 "use strict";
@@ -152,7 +156,7 @@ function initActiveNav() {
 /* =========================================================
    05. SCROLL REVEAL
    Elements with [data-reveal] fade up when first seen.
-   The animation itself lives in style.css.
+   The animation itself lives in src/tailwind.css (built to assets/css/site.css).
    ========================================================= */
 
 function initScrollReveal() {
@@ -180,7 +184,158 @@ function initScrollReveal() {
 }
 
 /* =========================================================
-   06. CONTACT FORM
+   06. HERO ROLE BADGE
+   Keeps the hero badge showing "IT Undergraduate".
+   ========================================================= */
+
+function initRoleRotator() {
+  const el = $("#roleRotator");
+  if (!el) return;
+
+  const roles = ["IT Undergraduate"];
+
+  el.textContent = roles[0];
+  if (roles.length < 2 || prefersReducedMotion()) return;
+
+  let index = 0;
+  window.setInterval(() => {
+    index = (index + 1) % roles.length;
+    el.classList.remove("is-swapping");
+    void el.offsetWidth; // restart the animation
+    el.textContent = roles[index];
+    el.classList.add("is-swapping");
+    el.addEventListener("animationend", () => el.classList.remove("is-swapping"), {
+      once: true,
+    });
+  }, 3000);
+}
+
+/* =========================================================
+   07. ANIMATED COUNTERS
+   Counts up numbers marked with [data-count-to] when visible.
+   ========================================================= */
+
+function initCounters() {
+  const counters = $$("[data-count-to]");
+  if (!counters.length) return;
+
+  const run = (el) => {
+    const target = Number(el.dataset.countTo) || 0;
+
+    if (prefersReducedMotion()) {
+      el.textContent = String(target);
+      return;
+    }
+
+    const duration = 1300;
+    const startTime = performance.now();
+
+    const tick = (now) => {
+      const progress = Math.min((now - startTime) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      el.textContent = String(Math.round(target * eased));
+      if (progress < 1) requestAnimationFrame(tick);
+    };
+
+    requestAnimationFrame(tick);
+  };
+
+  if (!("IntersectionObserver" in window)) {
+    counters.forEach(run);
+    return;
+  }
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        run(entry.target);
+        observer.unobserve(entry.target);
+      });
+    },
+    { threshold: 0.4 }
+  );
+
+  counters.forEach((el) => observer.observe(el));
+}
+
+/* =========================================================
+   08. TIMELINE PROGRESS
+   Grows the glowing rail and lights up nodes as you scroll.
+   ========================================================= */
+
+function initTimeline() {
+  const timeline = $("#timeline");
+  const progress = $("#timelineProgress");
+  if (!timeline || !progress) return;
+
+  const items = $$(".timeline-item", timeline);
+
+  if (prefersReducedMotion()) {
+    progress.style.height = "100%";
+    items.forEach((item) => item.classList.add("is-active"));
+    return;
+  }
+
+  const update = () => {
+    const rect = timeline.getBoundingClientRect();
+    const vh = window.innerHeight;
+    const start = vh * 0.72;
+    const raw = (start - rect.top) / Math.max(rect.height, 1);
+    const percent = Math.min(Math.max(raw, 0), 1) * 100;
+    progress.style.height = `${percent}%`;
+
+    const marker = vh * 0.58;
+    items.forEach((item) => {
+      item.classList.toggle("is-active", item.getBoundingClientRect().top <= marker);
+    });
+  };
+
+  window.addEventListener("scroll", throttleFrame(update), { passive: true });
+  window.addEventListener("resize", throttleFrame(update));
+  update();
+}
+
+/* =========================================================
+   09. CARD TILT + SPOTLIGHT
+   Adds a subtle 3D tilt and a glow that follows the pointer.
+   Only runs on devices with a fine pointer (mouse/trackpad).
+   ========================================================= */
+
+function initInteractiveCards() {
+  if (prefersReducedMotion()) return;
+  if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+
+  $$(".tilt").forEach((card) => {
+    const strength = 6;
+
+    card.addEventListener("pointermove", (event) => {
+      const rect = card.getBoundingClientRect();
+      const px = (event.clientX - rect.left) / rect.width;
+      const py = (event.clientY - rect.top) / rect.height;
+      card.style.setProperty("--ry", `${((px - 0.5) * strength).toFixed(2)}deg`);
+      card.style.setProperty("--rx", `${((0.5 - py) * strength).toFixed(2)}deg`);
+      card.style.setProperty("--mx", `${(px * 100).toFixed(1)}%`);
+      card.style.setProperty("--my", `${(py * 100).toFixed(1)}%`);
+    });
+
+    card.addEventListener("pointerleave", () => {
+      card.style.setProperty("--rx", "0deg");
+      card.style.setProperty("--ry", "0deg");
+    });
+  });
+
+  $$(".spotlight").forEach((card) => {
+    card.addEventListener("pointermove", (event) => {
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty("--mx", `${(event.clientX - rect.left).toFixed(1)}px`);
+      card.style.setProperty("--my", `${(event.clientY - rect.top).toFixed(1)}px`);
+    });
+  });
+}
+
+/* =========================================================
+   10. CONTACT FORM
    Checks the fields in the browser, then sends the message
    to the backend at POST /api/contact (see server.js).
    ========================================================= */
@@ -365,7 +520,7 @@ function initContactForm() {
 }
 
 /* =========================================================
-   07. BACK TO TOP
+   11. BACK TO TOP
    ========================================================= */
 
 function initBackToTop() {
@@ -391,7 +546,7 @@ function initBackToTop() {
 }
 
 /* =========================================================
-   08. FOOTER YEAR
+   12. FOOTER YEAR
    ========================================================= */
 
 function initFooterYear() {
@@ -400,7 +555,7 @@ function initFooterYear() {
 }
 
 /* =========================================================
-   09. START EVERYTHING
+   13. START EVERYTHING
    ========================================================= */
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -408,6 +563,10 @@ document.addEventListener("DOMContentLoaded", () => {
   initMobileMenu();
   initActiveNav();
   initScrollReveal();
+  initRoleRotator();
+  initCounters();
+  initTimeline();
+  initInteractiveCards();
   initContactForm();
   initBackToTop();
   initFooterYear();

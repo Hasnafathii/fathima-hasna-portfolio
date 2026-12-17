@@ -1,6 +1,6 @@
 # Fathima Hasna — Personal Portfolio
 
-A modern, responsive portfolio for **Fathima Hasna**, IT Undergraduate and Administrative Professional. The front end is plain **HTML5, CSS3 and vanilla JavaScript** (no frameworks, no build step). A small **Node.js backend** receives and emails contact-form messages.
+A modern, animated portfolio for **Fathima Hasna**, Bachelor of Applied Information Technology undergraduate at SLTC Research University, aspiring IT professional and freelancer (formerly Secretary &amp; Account Assistant). The front end is **HTML5, Tailwind CSS and vanilla JavaScript** (no runtime frameworks). Tailwind is compiled ahead of time into a single static file, so the site loads fast and needs no build step to run. A small **Node.js backend** receives and emails contact-form messages.
 
 Palette: warm white, soft beige and dark navy with a terracotta accent, set in *Fraunces* (headings) and *Manrope* (body).
 
@@ -8,7 +8,7 @@ Palette: warm white, soft beige and dark navy with a terracotta accent, set in *
 
 ## 1. Run the site locally
 
-You need [Node.js](https://nodejs.org) (version 18 or newer). No `npm install` is required — the server uses zero extra packages.
+You need [Node.js](https://nodejs.org) (version 18 or newer). No `npm install` is required — the compiled Tailwind CSS is already included and the server uses zero packages.
 
 1. Open a terminal in this folder (`Default Project`).
 2. Run:
@@ -29,29 +29,26 @@ To stop the server, press `Ctrl + C` in the terminal.
 
 | Section | What it shows |
 |---|---|
-| **Home** | Name, role line, intro, **Explore My Work** + **Download CV** buttons, location, profile photo with a *Currently studying* note and a floating **Professional Skills** card |
-| **About** | Summary, interests (Information Technology, Web Development, Graphic Design, Professional Development), goals, "At a glance" card, and **Internship roles I'm targeting** (6 roles with their relevant skills) |
-| **Skills** | Administrative Skills (6 icon cards), Technical Interests & Skills (3 icon cards), Professional Skills (8 skills). No invented percentages |
-| **Projects** | 3 cards describing work in development / preparation / planned. They are deliberately not presented as finished projects |
-| **Experience** | Vertical timeline: Secretary — Loyal Global Travels (Dec 2023 – Present) and Account Assistant — Star Home Solution (Sep 2023 – Dec 2023) |
+| **Home** | Name, fixed **IT Undergraduate** badge, **Open to IT Internship Opportunities \| Eager to Learn, Grow &amp; Contribute** note, **View My Experience** + **Download CV** buttons, location, and profile photo with a *Currently studying* note |
+| **About** | Animated highlight counters, personal "About Me" introduction, strengths, IT career goals and an "At a glance" card |
+| **Experience** | Dark animated timeline: **Freelancer — Independent (2026 - Present)**, **Secretary — Loyal Global Travels (Pvt) Ltd, Pilimathalawa (Dec 2023 - May 2026)** and **Account Assistant — Star Home Solution, Mawanella (Sep 2023 - Dec 2023)**, with key responsibilities and skill tags |
+| **Skills** | Administrative & Workplace Skills (6 icon cards), Technical Skills chips (Python, Java, JavaScript, Node.js, HTML, CSS, Git & GitHub, Figma, Database Management) and 5 interest cards (Software Engineering, Web Developer, UI/UX Design, Network Engineering, Python / Data Analyst Intern), Professional Skills (8 skills). No invented percentages |
+| **Projects** | 3 cards: **LANKA_STORE — Shop Inventory &amp; Billing System** (Node.js + vanilla JavaScript, source on GitHub), Graphic Design Showcase (in preparation) and Personal Portfolio Website (live — this site) |
 | **Education** | BSc Applied Information Technology (SLTC Research University), Certificate in English (ICST University Park), Certificate in Graphic Design and Web Development (Kingspan College Mawanella) |
-| **Contact** | Real email, phone, location and LinkedIn, plus a validated contact form connected to the backend |
-| **Footer** | "Designed & Developed by Fathima Hasna", "© 2026 All Rights Reserved.", LinkedIn / Email / Phone icons |
+| **Contact** | Real email, phone, location, LinkedIn and GitHub, message about IT internship opportunities, plus a validated contact form connected to the backend |
+| **Footer** | "Designed & Developed by Fathima Hasna", "© 2026 All Rights Reserved.", LinkedIn / GitHub / Email / Phone icons |
 
-Interactive features: sticky header, active nav highlight, mobile hamburger menu, smooth scrolling, scroll-reveal animations, inline form validation, server-side validation, spam protection, email notification, back-to-top button.
+Interactive features: sticky header, active nav highlight, mobile hamburger menu, smooth scrolling, scroll-reveal animations, rotating hero role badge, animated counters, scroll-driven timeline progress, 3D card tilt and pointer spotlight, inline form validation, server-side validation, spam protection, email notification, back-to-top button.
 
-### Internship roles listed in About
+### Experience shown on the site
 
-| Position | Relevant skills |
-|---|---|
-| Software Developer Intern | Java, Python |
-| Web Developer Intern | HTML, CSS, JavaScript, PHP |
-| Python Developer Intern | Python, SQLite |
-| UI/UX Design Intern | Figma, UI/UX |
-| IT Support Intern | Troubleshooting, computer fundamentals |
-| Data Analyst Intern | Python, Pandas, Power BI |
+| Role | Company | Location | Dates |
+|---|---|---|---|
+| Freelancer | Independent | Hemmathagama, Sri Lanka | 2026 — Present |
+| Secretary | Loyal Global Travels (Pvt) Ltd | Pilimathalawa, Sri Lanka | Dec 2023 — May 2026 |
+| Account Assistant | Star Home Solution | Mawanella, Sri Lanka | Sep 2023 — Dec 2023 |
 
-These are shown as **roles being sought** and the skills relevant to each — they are not claims that every skill is already mastered. Edit them in `index.html` under the comment `Internship roles I am seeking`.
+Edit the roles, dates, bullets and tags in `index.html` under the `3. PROFESSIONAL EXPERIENCE` comment.
 
 ---
 
@@ -59,28 +56,34 @@ These are shown as **roles being sought** and the skills relevant to each — th
 
 ```text
 Default Project/
-├── index.html                  ← All page text and content
-├── style.css                   ← Colours, layout, animations
+├── index.html                  ← All page text, content and Tailwind utility classes
+├── src/
+│   └── tailwind.css            ← Tailwind source: theme colours, components, custom rules
+├── assets/
+│   ├── css/
+│   │   └── site.css            ← Compiled Tailwind CSS (generated from src/tailwind.css)
+│   ├── cv/
+│   │   ├── fathima-hasna-cv.pdf    ← Your CV (downloaded by "Download CV")
+│   │   └── cv-source.html          ← Editable HTML source for the CV
+│   ├── icons/
+│   │   └── favicon.svg
+│   └── images/
+│       ├── profile.jpg
+│       ├── project-shop.jpg
+│       ├── project-design.svg
+│       └── project-portfolio.svg
 ├── script.js                   ← Menu, animations, form validation + request
 ├── server.js                   ← Backend: serves the site and handles the form
-├── package.json                ← Project info ("npm start" runs the server)
+├── package.json                ← Project info + Tailwind build scripts
 ├── .env.example                ← Template for email settings
-├── .gitignore                  ← Keeps .env and saved messages out of git
+├── .gitignore                  ← Keeps .env, node_modules and saved messages out of git
 ├── render.yaml                 ← Optional Render Blueprint for hosting
 ├── README.md
-├── data/
-│   └── .gitkeep                ← messages.json is saved here at runtime
-└── assets/
-    ├── cv/
-    │   └── fathima-hasna-cv.pdf      ← Your CV (downloaded by "Download CV")
-    ├── icons/
-    │   └── favicon.svg
-    └── images/
-        ├── profile.jpg
-        ├── project-web.svg
-        ├── project-design.svg
-        └── project-forensics.svg
+└── data/
+    └── .gitkeep                ← messages.json is saved here at runtime
 ```
+
+> `style.css` was replaced by Tailwind CSS. `assets/css/site.css` is the compiled output — do not edit it by hand; edit `src/tailwind.css` and rebuild instead (see section 4.6).
 
 ---
 
@@ -92,10 +95,10 @@ Open `index.html` in Notepad, VS Code or any text editor. Use `Ctrl + F` to find
 Replace `assets/images/profile.jpg` with another photo, **keeping the same file name**. A portrait (4:5) works best.
 
 ### 4.2 CV (Download CV button)
-`assets/cv/fathima-hasna-cv.pdf` is your current CV. To update it, replace that file with the new PDF **using the same file name**, or change the `href` in the button:
+`assets/cv/fathima-hasna-cv.pdf` is your current CV (one page, three qualifications). Its editable source is `assets/cv/cv-source.html`: open that file in a browser, use **Print → Save as PDF** (A4, no headers/footers) and save it over `assets/cv/fathima-hasna-cv.pdf` — or replace the PDF directly with another file **using the same name**. The button in `index.html` looks like this:
 
 ```html
-<a href="assets/cv/fathima-hasna-cv.pdf" class="btn btn--ghost" download>
+<a href="assets/cv/fathima-hasna-cv.pdf" class="btn btn-ghost max-[520px]:w-full" download>
 ```
 
 > **Privacy note:** your CV PDF contains your home address, email and phone number, and anyone who visits the site can download it. If you would prefer not to publish your address, create a version of the CV without it and replace the file.
@@ -108,38 +111,49 @@ Search `index.html` and replace every occurrence if a detail changes:
 | Email | `hasnafathii2398@gmail.com` | Contact list (`mailto:` link) and footer icon |
 | Phone | `+94 72 325 6135` / `tel:+94723256135` | Contact list and footer icon |
 | LinkedIn | `https://www.linkedin.com/in/fathima-hasna-3212b3332` | Contact list and footer icon |
+| GitHub | `https://github.com/Hasnafathii` | Contact list, footer icon and project link |
 | Location | `Hemmathagama, Sri Lanka` | Hero, About card, Contact list |
 
-The **GitHub** row is commented out in the Contact list. When you have a GitHub profile, uncomment that block (remove `<!--` above it and `-->` below it) and replace `your-username` with your username.
+### 4.4 Experience &amp; hero badge
+In `index.html`, search for `3. PROFESSIONAL EXPERIENCE`. Each role is one `<article class="timeline-item ...">` block with the date, job title, company, location, responsibility bullets and skill tags. Add, remove or reword roles there.
 
-### 4.4 Internship roles
-In `index.html`, search for `Internship roles I am seeking`. Each card is one `<li class="role-card">` with a title and a list of skill chips. Add, remove or reword roles there.
+The hero badge shows **IT Undergraduate**, set in `script.js` inside `initRoleRotator()` (`["IT Undergraduate"]`). Change that value if you want a different label (add more items to the array to make it rotate again).
 
 ### 4.5 Projects
-The three cards under `4. PROJECTS` currently describe upcoming work. When a project is finished:
+The three cards under `4. PROJECTS` are:
+
+1. **LANKA_STORE — Shop Inventory &amp; Billing System** — finished university project, with a dashboard screenshot (`assets/images/project-shop.jpg`) and a **View source on GitHub** link to <https://github.com/Hasnafathii/shop-inventory-billing>. The full app lives in the `shop-inventory-billing/` folder (its own `package.json` and README).
+2. **Graphic Design Showcase** — in preparation.
+3. **Personal Portfolio Website** — this site.
+
+When you finish another project:
 
 1. Put your project image in `assets/images/` and update `src="..."` plus the `alt` text.
-2. Update the badge (`In development`, `In preparation`, `Planned`), title, description and technology chips.
-3. Replace the `<p class="project-status">…</p>` line with a real link, for example:
+2. Update the badge (`In development`, `In preparation`, `Live`, `Completed`), title, description and technology chips.
+3. Replace the status `<p>` line with a real link, for example:
    ```html
-   <a href="https://github.com/your-username/project" class="btn btn--sm btn--ghost project-link" target="_blank" rel="noopener noreferrer">
-     View Project
+   <a href="https://github.com/Hasnafathii/your-repo" class="mt-4 flex items-center gap-1.5 border-t border-line-soft pt-3.5 text-[0.71rem] font-semibold tracking-[0.03em] text-muted-light transition-colors hover:text-accent-dark" target="_blank" rel="noopener noreferrer">
+     View source on GitHub
    </a>
    ```
-   and add this to `style.css`:
-   ```css
-   .project-link { align-self: flex-start; margin-top: 16px; }
-   ```
 
-### 4.6 Colours and fonts
-All colours are CSS variables at the top of `style.css`:
+### 4.6 Colours, fonts and the Tailwind build
+The design tokens live in the `@theme { … }` block at the top of `src/tailwind.css`:
 
 ```css
---cream: #FBF7F1;   --beige: #EFE6D8;   --navy: #15233B;
---accent: #9C5C3C;  --accent-light: #E4B896;
+--color-cream: #FBF7F1;   --color-beige: #EFE6D8;   --color-navy: #15233B;
+--color-accent: #9C5C3C;  --color-accent-light: #E4B896;
 ```
 
-Change a value once and it updates everywhere. Fonts are loaded from Google Fonts in the `<head>` of `index.html` (Georgia / Segoe UI are used if you are offline).
+Change a value once, rebuild the CSS, and it updates everywhere through Tailwind utilities such as `bg-cream`, `text-navy` or `text-accent`. Fonts are loaded from Google Fonts in the `<head>` of `index.html` (Georgia / Segoe UI are used if you are offline).
+
+`assets/css/site.css` is already built and committed, so nothing needs installing to run the site. Rebuild it only after editing `src/tailwind.css` or adding/changing Tailwind classes in `index.html`:
+
+```bash
+npm install          # first time only (installs the Tailwind CLI as a dev dependency)
+npm run build:css    # writes the minified assets/css/site.css
+npm run watch:css    # optional: rebuild automatically while editing
+```
 
 ---
 
@@ -149,7 +163,7 @@ Change a value once and it updates everywhere. Fonts are loaded from Google Font
 
 ### What it does
 
-- Serves `index.html`, `style.css`, `script.js` and the `assets/` folder. `server.js`, `.env`, `package.json`, `data/` and other files are never publicly downloadable.
+- Serves `index.html`, `script.js` and the `assets/` folder (including `assets/css/site.css`, the compiled Tailwind stylesheet). `server.js`, `.env`, `package.json`, `data/` and other files are never publicly downloadable.
 - Handles `POST /api/contact` with JSON `{ name, email, subject, message, website }`.
 - Validates every field again on the server:
   - Name: 2–80 characters
@@ -267,7 +281,7 @@ You can change the name in Render (**Settings → Name**) to something like `fat
 | Form says "please email me directly" | The page was opened as a file or the backend is not running. Use `node server.js` and open `http://localhost:3000` |
 | "Too many messages from this connection" | Rate limit reached (8 messages / 15 min). Wait a few minutes |
 | Email not arriving | Check the Render env variables (typos, spaces), confirm `CONTACT_TO` is the Resend account email, look in Spam, and read the Render **Logs** tab |
-| Styles or fonts look wrong | Hard-refresh (`Ctrl + F5`); check your internet connection for Google Fonts |
+| Styles or fonts look wrong | Hard-refresh (`Ctrl + F5`); check your internet connection for Google Fonts. If you changed `src/tailwind.css`, run `npm run build:css` and reload |
 | Page blank after upload | Make sure `index.html` is at the top level of the repository, not inside an extra folder |
 
 ---

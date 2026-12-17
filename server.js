@@ -2,7 +2,7 @@
    FATHIMA HASNA — PORTFOLIO SERVER
    ---------------------------------------------------------
    A small, dependency-free Node.js server that:
-     • serves index.html, style.css, script.js and /assets
+     • serves index.html, script.js and /assets (including the compiled Tailwind CSS)
      • accepts contact-form messages at POST /api/contact
      • checks every field again on the server
      • blocks spam with a hidden field and a simple rate limit
@@ -133,7 +133,7 @@ const escapeHtml = (value) =>
    package.json and data/ can never be downloaded.
    ========================================================= */
 
-const STATIC_FILES = new Set(["/index.html", "/style.css", "/script.js"]);
+const STATIC_FILES = new Set(["/index.html", "/script.js"]);
 
 const CONTENT_TYPES = {
   ".html": "text/html; charset=utf-8",
